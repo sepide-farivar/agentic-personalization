@@ -1,0 +1,3602 @@
+[
+ {
+  "id": "col-0000",
+  "title": "Germany military service files, 1910-1940",
+  "record_type": "military service files",
+  "region": "Germany",
+  "era": "1910-1940",
+  "topic": "farming families",
+  "description": "Digitized military service files from Germany covering 1910-1940, with entries about farming families."
+ },
+ {
+  "id": "col-0001",
+  "title": "Ohio birth records, 1800-1850",
+  "record_type": "birth records",
+  "region": "Ohio",
+  "era": "1800-1850",
+  "topic": "railroad workers",
+  "description": "Digitized birth records from Ohio covering 1800-1850, with entries about railroad workers."
+ },
+ {
+  "id": "col-0002",
+  "title": "Ireland land deeds, 1940-1970",
+  "record_type": "land deeds",
+  "region": "Ireland",
+  "era": "1940-1970",
+  "topic": "veterans",
+  "description": "Digitized land deeds from Ireland covering 1940-1970, with entries about veterans."
+ },
+ {
+  "id": "col-0003",
+  "title": "Italy census, 1910-1940",
+  "record_type": "census",
+  "region": "Italy",
+  "era": "1910-1940",
+  "topic": "coal mining towns",
+  "description": "Digitized census from Italy covering 1910-1940, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0004",
+  "title": "Mexico birth records, 1800-1850",
+  "record_type": "birth records",
+  "region": "Mexico",
+  "era": "1800-1850",
+  "topic": "coal mining towns",
+  "description": "Digitized birth records from Mexico covering 1800-1850, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0005",
+  "title": "California census, 1800-1850",
+  "record_type": "census",
+  "region": "California",
+  "era": "1800-1850",
+  "topic": "veterans",
+  "description": "Digitized census from California covering 1800-1850, with entries about veterans."
+ },
+ {
+  "id": "col-0006",
+  "title": "Ireland land deeds, 1940-1970",
+  "record_type": "land deeds",
+  "region": "Ireland",
+  "era": "1940-1970",
+  "topic": "coal mining towns",
+  "description": "Digitized land deeds from Ireland covering 1940-1970, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0007",
+  "title": "Mexico census, 1800-1850",
+  "record_type": "census",
+  "region": "Mexico",
+  "era": "1800-1850",
+  "topic": "factory workers",
+  "description": "Digitized census from Mexico covering 1800-1850, with entries about factory workers."
+ },
+ {
+  "id": "col-0008",
+  "title": "New York immigration manifests, 1850-1880",
+  "record_type": "immigration manifests",
+  "region": "New York",
+  "era": "1850-1880",
+  "topic": "port arrivals",
+  "description": "Digitized immigration manifests from New York covering 1850-1880, with entries about port arrivals."
+ },
+ {
+  "id": "col-0009",
+  "title": "Sweden land deeds, 1940-1970",
+  "record_type": "land deeds",
+  "region": "Sweden",
+  "era": "1940-1970",
+  "topic": "factory workers",
+  "description": "Digitized land deeds from Sweden covering 1940-1970, with entries about factory workers."
+ },
+ {
+  "id": "col-0010",
+  "title": "California birth records, 1940-1970",
+  "record_type": "birth records",
+  "region": "California",
+  "era": "1940-1970",
+  "topic": "veterans",
+  "description": "Digitized birth records from California covering 1940-1970, with entries about veterans."
+ },
+ {
+  "id": "col-0011",
+  "title": "Italy military service files, 1940-1970",
+  "record_type": "military service files",
+  "region": "Italy",
+  "era": "1940-1970",
+  "topic": "port arrivals",
+  "description": "Digitized military service files from Italy covering 1940-1970, with entries about port arrivals."
+ },
+ {
+  "id": "col-0012",
+  "title": "Ireland land deeds, 1940-1970",
+  "record_type": "land deeds",
+  "region": "Ireland",
+  "era": "1940-1970",
+  "topic": "veterans",
+  "description": "Digitized land deeds from Ireland covering 1940-1970, with entries about veterans."
+ },
+ {
+  "id": "col-0013",
+  "title": "Quebec newspapers, 1940-1970",
+  "record_type": "newspapers",
+  "region": "Quebec",
+  "era": "1940-1970",
+  "topic": "coal mining towns",
+  "description": "Digitized newspapers from Quebec covering 1940-1970, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0014",
+  "title": "Texas military service files, 1940-1970",
+  "record_type": "military service files",
+  "region": "Texas",
+  "era": "1940-1970",
+  "topic": "fishing villages",
+  "description": "Digitized military service files from Texas covering 1940-1970, with entries about fishing villages."
+ },
+ {
+  "id": "col-0015",
+  "title": "Sweden military service files, 1850-1880",
+  "record_type": "military service files",
+  "region": "Sweden",
+  "era": "1850-1880",
+  "topic": "factory workers",
+  "description": "Digitized military service files from Sweden covering 1850-1880, with entries about factory workers."
+ },
+ {
+  "id": "col-0016",
+  "title": "Italy death records, 1940-1970",
+  "record_type": "death records",
+  "region": "Italy",
+  "era": "1940-1970",
+  "topic": "orphanages",
+  "description": "Digitized death records from Italy covering 1940-1970, with entries about orphanages."
+ },
+ {
+  "id": "col-0017",
+  "title": "Texas church registers, 1880-1910",
+  "record_type": "church registers",
+  "region": "Texas",
+  "era": "1880-1910",
+  "topic": "fishing villages",
+  "description": "Digitized church registers from Texas covering 1880-1910, with entries about fishing villages."
+ },
+ {
+  "id": "col-0018",
+  "title": "California immigration manifests, 1800-1850",
+  "record_type": "immigration manifests",
+  "region": "California",
+  "era": "1800-1850",
+  "topic": "port arrivals",
+  "description": "Digitized immigration manifests from California covering 1800-1850, with entries about port arrivals."
+ },
+ {
+  "id": "col-0019",
+  "title": "New York church registers, 1850-1880",
+  "record_type": "church registers",
+  "region": "New York",
+  "era": "1850-1880",
+  "topic": "railroad workers",
+  "description": "Digitized church registers from New York covering 1850-1880, with entries about railroad workers."
+ },
+ {
+  "id": "col-0020",
+  "title": "Texas marriage records, 1910-1940",
+  "record_type": "marriage records",
+  "region": "Texas",
+  "era": "1910-1940",
+  "topic": "farming families",
+  "description": "Digitized marriage records from Texas covering 1910-1940, with entries about farming families."
+ },
+ {
+  "id": "col-0021",
+  "title": "Ohio birth records, 1940-1970",
+  "record_type": "birth records",
+  "region": "Ohio",
+  "era": "1940-1970",
+  "topic": "railroad workers",
+  "description": "Digitized birth records from Ohio covering 1940-1970, with entries about railroad workers."
+ },
+ {
+  "id": "col-0022",
+  "title": "Scotland military service files, 1880-1910",
+  "record_type": "military service files",
+  "region": "Scotland",
+  "era": "1880-1910",
+  "topic": "fishing villages",
+  "description": "Digitized military service files from Scotland covering 1880-1910, with entries about fishing villages."
+ },
+ {
+  "id": "col-0023",
+  "title": "Texas land deeds, 1800-1850",
+  "record_type": "land deeds",
+  "region": "Texas",
+  "era": "1800-1850",
+  "topic": "port arrivals",
+  "description": "Digitized land deeds from Texas covering 1800-1850, with entries about port arrivals."
+ },
+ {
+  "id": "col-0024",
+  "title": "Texas immigration manifests, 1800-1850",
+  "record_type": "immigration manifests",
+  "region": "Texas",
+  "era": "1800-1850",
+  "topic": "farming families",
+  "description": "Digitized immigration manifests from Texas covering 1800-1850, with entries about farming families."
+ },
+ {
+  "id": "col-0025",
+  "title": "Quebec immigration manifests, 1940-1970",
+  "record_type": "immigration manifests",
+  "region": "Quebec",
+  "era": "1940-1970",
+  "topic": "fishing villages",
+  "description": "Digitized immigration manifests from Quebec covering 1940-1970, with entries about fishing villages."
+ },
+ {
+  "id": "col-0026",
+  "title": "Scotland immigration manifests, 1910-1940",
+  "record_type": "immigration manifests",
+  "region": "Scotland",
+  "era": "1910-1940",
+  "topic": "railroad workers",
+  "description": "Digitized immigration manifests from Scotland covering 1910-1940, with entries about railroad workers."
+ },
+ {
+  "id": "col-0027",
+  "title": "Texas census, 1880-1910",
+  "record_type": "census",
+  "region": "Texas",
+  "era": "1880-1910",
+  "topic": "factory workers",
+  "description": "Digitized census from Texas covering 1880-1910, with entries about factory workers."
+ },
+ {
+  "id": "col-0028",
+  "title": "Italy land deeds, 1910-1940",
+  "record_type": "land deeds",
+  "region": "Italy",
+  "era": "1910-1940",
+  "topic": "farming families",
+  "description": "Digitized land deeds from Italy covering 1910-1940, with entries about farming families."
+ },
+ {
+  "id": "col-0029",
+  "title": "Sweden death records, 1850-1880",
+  "record_type": "death records",
+  "region": "Sweden",
+  "era": "1850-1880",
+  "topic": "veterans",
+  "description": "Digitized death records from Sweden covering 1850-1880, with entries about veterans."
+ },
+ {
+  "id": "col-0030",
+  "title": "New York city directories, 1910-1940",
+  "record_type": "city directories",
+  "region": "New York",
+  "era": "1910-1940",
+  "topic": "port arrivals",
+  "description": "Digitized city directories from New York covering 1910-1940, with entries about port arrivals."
+ },
+ {
+  "id": "col-0031",
+  "title": "Texas marriage records, 1910-1940",
+  "record_type": "marriage records",
+  "region": "Texas",
+  "era": "1910-1940",
+  "topic": "orphanages",
+  "description": "Digitized marriage records from Texas covering 1910-1940, with entries about orphanages."
+ },
+ {
+  "id": "col-0032",
+  "title": "New York marriage records, 1940-1970",
+  "record_type": "marriage records",
+  "region": "New York",
+  "era": "1940-1970",
+  "topic": "orphanages",
+  "description": "Digitized marriage records from New York covering 1940-1970, with entries about orphanages."
+ },
+ {
+  "id": "col-0033",
+  "title": "Poland city directories, 1910-1940",
+  "record_type": "city directories",
+  "region": "Poland",
+  "era": "1910-1940",
+  "topic": "veterans",
+  "description": "Digitized city directories from Poland covering 1910-1940, with entries about veterans."
+ },
+ {
+  "id": "col-0034",
+  "title": "Italy marriage records, 1850-1880",
+  "record_type": "marriage records",
+  "region": "Italy",
+  "era": "1850-1880",
+  "topic": "factory workers",
+  "description": "Digitized marriage records from Italy covering 1850-1880, with entries about factory workers."
+ },
+ {
+  "id": "col-0035",
+  "title": "Quebec death records, 1850-1880",
+  "record_type": "death records",
+  "region": "Quebec",
+  "era": "1850-1880",
+  "topic": "farming families",
+  "description": "Digitized death records from Quebec covering 1850-1880, with entries about farming families."
+ },
+ {
+  "id": "col-0036",
+  "title": "California newspapers, 1850-1880",
+  "record_type": "newspapers",
+  "region": "California",
+  "era": "1850-1880",
+  "topic": "orphanages",
+  "description": "Digitized newspapers from California covering 1850-1880, with entries about orphanages."
+ },
+ {
+  "id": "col-0037",
+  "title": "Ireland immigration manifests, 1850-1880",
+  "record_type": "immigration manifests",
+  "region": "Ireland",
+  "era": "1850-1880",
+  "topic": "coal mining towns",
+  "description": "Digitized immigration manifests from Ireland covering 1850-1880, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0038",
+  "title": "Poland church registers, 1940-1970",
+  "record_type": "church registers",
+  "region": "Poland",
+  "era": "1940-1970",
+  "topic": "railroad workers",
+  "description": "Digitized church registers from Poland covering 1940-1970, with entries about railroad workers."
+ },
+ {
+  "id": "col-0039",
+  "title": "Scotland marriage records, 1940-1970",
+  "record_type": "marriage records",
+  "region": "Scotland",
+  "era": "1940-1970",
+  "topic": "farming families",
+  "description": "Digitized marriage records from Scotland covering 1940-1970, with entries about farming families."
+ },
+ {
+  "id": "col-0040",
+  "title": "Quebec newspapers, 1940-1970",
+  "record_type": "newspapers",
+  "region": "Quebec",
+  "era": "1940-1970",
+  "topic": "coal mining towns",
+  "description": "Digitized newspapers from Quebec covering 1940-1970, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0041",
+  "title": "New York city directories, 1910-1940",
+  "record_type": "city directories",
+  "region": "New York",
+  "era": "1910-1940",
+  "topic": "port arrivals",
+  "description": "Digitized city directories from New York covering 1910-1940, with entries about port arrivals."
+ },
+ {
+  "id": "col-0042",
+  "title": "Quebec newspapers, 1910-1940",
+  "record_type": "newspapers",
+  "region": "Quebec",
+  "era": "1910-1940",
+  "topic": "farming families",
+  "description": "Digitized newspapers from Quebec covering 1910-1940, with entries about farming families."
+ },
+ {
+  "id": "col-0043",
+  "title": "Italy death records, 1850-1880",
+  "record_type": "death records",
+  "region": "Italy",
+  "era": "1850-1880",
+  "topic": "fishing villages",
+  "description": "Digitized death records from Italy covering 1850-1880, with entries about fishing villages."
+ },
+ {
+  "id": "col-0044",
+  "title": "Italy marriage records, 1880-1910",
+  "record_type": "marriage records",
+  "region": "Italy",
+  "era": "1880-1910",
+  "topic": "farming families",
+  "description": "Digitized marriage records from Italy covering 1880-1910, with entries about farming families."
+ },
+ {
+  "id": "col-0045",
+  "title": "Ireland birth records, 1940-1970",
+  "record_type": "birth records",
+  "region": "Ireland",
+  "era": "1940-1970",
+  "topic": "factory workers",
+  "description": "Digitized birth records from Ireland covering 1940-1970, with entries about factory workers."
+ },
+ {
+  "id": "col-0046",
+  "title": "Italy church registers, 1880-1910",
+  "record_type": "church registers",
+  "region": "Italy",
+  "era": "1880-1910",
+  "topic": "farming families",
+  "description": "Digitized church registers from Italy covering 1880-1910, with entries about farming families."
+ },
+ {
+  "id": "col-0047",
+  "title": "Mexico birth records, 1940-1970",
+  "record_type": "birth records",
+  "region": "Mexico",
+  "era": "1940-1970",
+  "topic": "coal mining towns",
+  "description": "Digitized birth records from Mexico covering 1940-1970, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0048",
+  "title": "Quebec marriage records, 1880-1910",
+  "record_type": "marriage records",
+  "region": "Quebec",
+  "era": "1880-1910",
+  "topic": "railroad workers",
+  "description": "Digitized marriage records from Quebec covering 1880-1910, with entries about railroad workers."
+ },
+ {
+  "id": "col-0049",
+  "title": "Poland land deeds, 1910-1940",
+  "record_type": "land deeds",
+  "region": "Poland",
+  "era": "1910-1940",
+  "topic": "port arrivals",
+  "description": "Digitized land deeds from Poland covering 1910-1940, with entries about port arrivals."
+ },
+ {
+  "id": "col-0050",
+  "title": "Texas birth records, 1910-1940",
+  "record_type": "birth records",
+  "region": "Texas",
+  "era": "1910-1940",
+  "topic": "fishing villages",
+  "description": "Digitized birth records from Texas covering 1910-1940, with entries about fishing villages."
+ },
+ {
+  "id": "col-0051",
+  "title": "Sweden newspapers, 1800-1850",
+  "record_type": "newspapers",
+  "region": "Sweden",
+  "era": "1800-1850",
+  "topic": "factory workers",
+  "description": "Digitized newspapers from Sweden covering 1800-1850, with entries about factory workers."
+ },
+ {
+  "id": "col-0052",
+  "title": "Scotland birth records, 1880-1910",
+  "record_type": "birth records",
+  "region": "Scotland",
+  "era": "1880-1910",
+  "topic": "orphanages",
+  "description": "Digitized birth records from Scotland covering 1880-1910, with entries about orphanages."
+ },
+ {
+  "id": "col-0053",
+  "title": "Scotland newspapers, 1850-1880",
+  "record_type": "newspapers",
+  "region": "Scotland",
+  "era": "1850-1880",
+  "topic": "farming families",
+  "description": "Digitized newspapers from Scotland covering 1850-1880, with entries about farming families."
+ },
+ {
+  "id": "col-0054",
+  "title": "Ohio death records, 1880-1910",
+  "record_type": "death records",
+  "region": "Ohio",
+  "era": "1880-1910",
+  "topic": "factory workers",
+  "description": "Digitized death records from Ohio covering 1880-1910, with entries about factory workers."
+ },
+ {
+  "id": "col-0055",
+  "title": "Ireland church registers, 1940-1970",
+  "record_type": "church registers",
+  "region": "Ireland",
+  "era": "1940-1970",
+  "topic": "orphanages",
+  "description": "Digitized church registers from Ireland covering 1940-1970, with entries about orphanages."
+ },
+ {
+  "id": "col-0056",
+  "title": "Scotland birth records, 1880-1910",
+  "record_type": "birth records",
+  "region": "Scotland",
+  "era": "1880-1910",
+  "topic": "railroad workers",
+  "description": "Digitized birth records from Scotland covering 1880-1910, with entries about railroad workers."
+ },
+ {
+  "id": "col-0057",
+  "title": "Poland marriage records, 1850-1880",
+  "record_type": "marriage records",
+  "region": "Poland",
+  "era": "1850-1880",
+  "topic": "railroad workers",
+  "description": "Digitized marriage records from Poland covering 1850-1880, with entries about railroad workers."
+ },
+ {
+  "id": "col-0058",
+  "title": "California death records, 1850-1880",
+  "record_type": "death records",
+  "region": "California",
+  "era": "1850-1880",
+  "topic": "veterans",
+  "description": "Digitized death records from California covering 1850-1880, with entries about veterans."
+ },
+ {
+  "id": "col-0059",
+  "title": "Scotland city directories, 1850-1880",
+  "record_type": "city directories",
+  "region": "Scotland",
+  "era": "1850-1880",
+  "topic": "veterans",
+  "description": "Digitized city directories from Scotland covering 1850-1880, with entries about veterans."
+ },
+ {
+  "id": "col-0060",
+  "title": "Texas church registers, 1880-1910",
+  "record_type": "church registers",
+  "region": "Texas",
+  "era": "1880-1910",
+  "topic": "farming families",
+  "description": "Digitized church registers from Texas covering 1880-1910, with entries about farming families."
+ },
+ {
+  "id": "col-0061",
+  "title": "Sweden census, 1910-1940",
+  "record_type": "census",
+  "region": "Sweden",
+  "era": "1910-1940",
+  "topic": "orphanages",
+  "description": "Digitized census from Sweden covering 1910-1940, with entries about orphanages."
+ },
+ {
+  "id": "col-0062",
+  "title": "Scotland death records, 1940-1970",
+  "record_type": "death records",
+  "region": "Scotland",
+  "era": "1940-1970",
+  "topic": "railroad workers",
+  "description": "Digitized death records from Scotland covering 1940-1970, with entries about railroad workers."
+ },
+ {
+  "id": "col-0063",
+  "title": "Scotland newspapers, 1880-1910",
+  "record_type": "newspapers",
+  "region": "Scotland",
+  "era": "1880-1910",
+  "topic": "railroad workers",
+  "description": "Digitized newspapers from Scotland covering 1880-1910, with entries about railroad workers."
+ },
+ {
+  "id": "col-0064",
+  "title": "Mexico birth records, 1800-1850",
+  "record_type": "birth records",
+  "region": "Mexico",
+  "era": "1800-1850",
+  "topic": "veterans",
+  "description": "Digitized birth records from Mexico covering 1800-1850, with entries about veterans."
+ },
+ {
+  "id": "col-0065",
+  "title": "Mexico newspapers, 1880-1910",
+  "record_type": "newspapers",
+  "region": "Mexico",
+  "era": "1880-1910",
+  "topic": "veterans",
+  "description": "Digitized newspapers from Mexico covering 1880-1910, with entries about veterans."
+ },
+ {
+  "id": "col-0066",
+  "title": "California newspapers, 1940-1970",
+  "record_type": "newspapers",
+  "region": "California",
+  "era": "1940-1970",
+  "topic": "farming families",
+  "description": "Digitized newspapers from California covering 1940-1970, with entries about farming families."
+ },
+ {
+  "id": "col-0067",
+  "title": "Quebec newspapers, 1880-1910",
+  "record_type": "newspapers",
+  "region": "Quebec",
+  "era": "1880-1910",
+  "topic": "port arrivals",
+  "description": "Digitized newspapers from Quebec covering 1880-1910, with entries about port arrivals."
+ },
+ {
+  "id": "col-0068",
+  "title": "New York birth records, 1850-1880",
+  "record_type": "birth records",
+  "region": "New York",
+  "era": "1850-1880",
+  "topic": "fishing villages",
+  "description": "Digitized birth records from New York covering 1850-1880, with entries about fishing villages."
+ },
+ {
+  "id": "col-0069",
+  "title": "New York marriage records, 1880-1910",
+  "record_type": "marriage records",
+  "region": "New York",
+  "era": "1880-1910",
+  "topic": "port arrivals",
+  "description": "Digitized marriage records from New York covering 1880-1910, with entries about port arrivals."
+ },
+ {
+  "id": "col-0070",
+  "title": "Texas city directories, 1910-1940",
+  "record_type": "city directories",
+  "region": "Texas",
+  "era": "1910-1940",
+  "topic": "port arrivals",
+  "description": "Digitized city directories from Texas covering 1910-1940, with entries about port arrivals."
+ },
+ {
+  "id": "col-0071",
+  "title": "Germany marriage records, 1850-1880",
+  "record_type": "marriage records",
+  "region": "Germany",
+  "era": "1850-1880",
+  "topic": "farming families",
+  "description": "Digitized marriage records from Germany covering 1850-1880, with entries about farming families."
+ },
+ {
+  "id": "col-0072",
+  "title": "California marriage records, 1910-1940",
+  "record_type": "marriage records",
+  "region": "California",
+  "era": "1910-1940",
+  "topic": "factory workers",
+  "description": "Digitized marriage records from California covering 1910-1940, with entries about factory workers."
+ },
+ {
+  "id": "col-0073",
+  "title": "California land deeds, 1910-1940",
+  "record_type": "land deeds",
+  "region": "California",
+  "era": "1910-1940",
+  "topic": "railroad workers",
+  "description": "Digitized land deeds from California covering 1910-1940, with entries about railroad workers."
+ },
+ {
+  "id": "col-0074",
+  "title": "Ohio marriage records, 1940-1970",
+  "record_type": "marriage records",
+  "region": "Ohio",
+  "era": "1940-1970",
+  "topic": "factory workers",
+  "description": "Digitized marriage records from Ohio covering 1940-1970, with entries about factory workers."
+ },
+ {
+  "id": "col-0075",
+  "title": "Ireland census, 1800-1850",
+  "record_type": "census",
+  "region": "Ireland",
+  "era": "1800-1850",
+  "topic": "factory workers",
+  "description": "Digitized census from Ireland covering 1800-1850, with entries about factory workers."
+ },
+ {
+  "id": "col-0076",
+  "title": "Mexico city directories, 1850-1880",
+  "record_type": "city directories",
+  "region": "Mexico",
+  "era": "1850-1880",
+  "topic": "farming families",
+  "description": "Digitized city directories from Mexico covering 1850-1880, with entries about farming families."
+ },
+ {
+  "id": "col-0077",
+  "title": "Mexico immigration manifests, 1880-1910",
+  "record_type": "immigration manifests",
+  "region": "Mexico",
+  "era": "1880-1910",
+  "topic": "veterans",
+  "description": "Digitized immigration manifests from Mexico covering 1880-1910, with entries about veterans."
+ },
+ {
+  "id": "col-0078",
+  "title": "Poland land deeds, 1880-1910",
+  "record_type": "land deeds",
+  "region": "Poland",
+  "era": "1880-1910",
+  "topic": "coal mining towns",
+  "description": "Digitized land deeds from Poland covering 1880-1910, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0079",
+  "title": "Ireland marriage records, 1880-1910",
+  "record_type": "marriage records",
+  "region": "Ireland",
+  "era": "1880-1910",
+  "topic": "fishing villages",
+  "description": "Digitized marriage records from Ireland covering 1880-1910, with entries about fishing villages."
+ },
+ {
+  "id": "col-0080",
+  "title": "Ohio land deeds, 1910-1940",
+  "record_type": "land deeds",
+  "region": "Ohio",
+  "era": "1910-1940",
+  "topic": "factory workers",
+  "description": "Digitized land deeds from Ohio covering 1910-1940, with entries about factory workers."
+ },
+ {
+  "id": "col-0081",
+  "title": "Germany church registers, 1940-1970",
+  "record_type": "church registers",
+  "region": "Germany",
+  "era": "1940-1970",
+  "topic": "farming families",
+  "description": "Digitized church registers from Germany covering 1940-1970, with entries about farming families."
+ },
+ {
+  "id": "col-0082",
+  "title": "Germany newspapers, 1940-1970",
+  "record_type": "newspapers",
+  "region": "Germany",
+  "era": "1940-1970",
+  "topic": "farming families",
+  "description": "Digitized newspapers from Germany covering 1940-1970, with entries about farming families."
+ },
+ {
+  "id": "col-0083",
+  "title": "Germany marriage records, 1850-1880",
+  "record_type": "marriage records",
+  "region": "Germany",
+  "era": "1850-1880",
+  "topic": "fishing villages",
+  "description": "Digitized marriage records from Germany covering 1850-1880, with entries about fishing villages."
+ },
+ {
+  "id": "col-0084",
+  "title": "Scotland land deeds, 1800-1850",
+  "record_type": "land deeds",
+  "region": "Scotland",
+  "era": "1800-1850",
+  "topic": "farming families",
+  "description": "Digitized land deeds from Scotland covering 1800-1850, with entries about farming families."
+ },
+ {
+  "id": "col-0085",
+  "title": "Quebec military service files, 1940-1970",
+  "record_type": "military service files",
+  "region": "Quebec",
+  "era": "1940-1970",
+  "topic": "fishing villages",
+  "description": "Digitized military service files from Quebec covering 1940-1970, with entries about fishing villages."
+ },
+ {
+  "id": "col-0086",
+  "title": "Ohio birth records, 1800-1850",
+  "record_type": "birth records",
+  "region": "Ohio",
+  "era": "1800-1850",
+  "topic": "veterans",
+  "description": "Digitized birth records from Ohio covering 1800-1850, with entries about veterans."
+ },
+ {
+  "id": "col-0087",
+  "title": "Sweden death records, 1800-1850",
+  "record_type": "death records",
+  "region": "Sweden",
+  "era": "1800-1850",
+  "topic": "port arrivals",
+  "description": "Digitized death records from Sweden covering 1800-1850, with entries about port arrivals."
+ },
+ {
+  "id": "col-0088",
+  "title": "Texas church registers, 1940-1970",
+  "record_type": "church registers",
+  "region": "Texas",
+  "era": "1940-1970",
+  "topic": "farming families",
+  "description": "Digitized church registers from Texas covering 1940-1970, with entries about farming families."
+ },
+ {
+  "id": "col-0089",
+  "title": "Texas birth records, 1880-1910",
+  "record_type": "birth records",
+  "region": "Texas",
+  "era": "1880-1910",
+  "topic": "veterans",
+  "description": "Digitized birth records from Texas covering 1880-1910, with entries about veterans."
+ },
+ {
+  "id": "col-0090",
+  "title": "Texas immigration manifests, 1940-1970",
+  "record_type": "immigration manifests",
+  "region": "Texas",
+  "era": "1940-1970",
+  "topic": "fishing villages",
+  "description": "Digitized immigration manifests from Texas covering 1940-1970, with entries about fishing villages."
+ },
+ {
+  "id": "col-0091",
+  "title": "Mexico church registers, 1940-1970",
+  "record_type": "church registers",
+  "region": "Mexico",
+  "era": "1940-1970",
+  "topic": "orphanages",
+  "description": "Digitized church registers from Mexico covering 1940-1970, with entries about orphanages."
+ },
+ {
+  "id": "col-0092",
+  "title": "Mexico church registers, 1910-1940",
+  "record_type": "church registers",
+  "region": "Mexico",
+  "era": "1910-1940",
+  "topic": "factory workers",
+  "description": "Digitized church registers from Mexico covering 1910-1940, with entries about factory workers."
+ },
+ {
+  "id": "col-0093",
+  "title": "Italy city directories, 1910-1940",
+  "record_type": "city directories",
+  "region": "Italy",
+  "era": "1910-1940",
+  "topic": "fishing villages",
+  "description": "Digitized city directories from Italy covering 1910-1940, with entries about fishing villages."
+ },
+ {
+  "id": "col-0094",
+  "title": "Italy military service files, 1850-1880",
+  "record_type": "military service files",
+  "region": "Italy",
+  "era": "1850-1880",
+  "topic": "coal mining towns",
+  "description": "Digitized military service files from Italy covering 1850-1880, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0095",
+  "title": "Mexico birth records, 1880-1910",
+  "record_type": "birth records",
+  "region": "Mexico",
+  "era": "1880-1910",
+  "topic": "port arrivals",
+  "description": "Digitized birth records from Mexico covering 1880-1910, with entries about port arrivals."
+ },
+ {
+  "id": "col-0096",
+  "title": "Scotland marriage records, 1880-1910",
+  "record_type": "marriage records",
+  "region": "Scotland",
+  "era": "1880-1910",
+  "topic": "factory workers",
+  "description": "Digitized marriage records from Scotland covering 1880-1910, with entries about factory workers."
+ },
+ {
+  "id": "col-0097",
+  "title": "Germany immigration manifests, 1910-1940",
+  "record_type": "immigration manifests",
+  "region": "Germany",
+  "era": "1910-1940",
+  "topic": "veterans",
+  "description": "Digitized immigration manifests from Germany covering 1910-1940, with entries about veterans."
+ },
+ {
+  "id": "col-0098",
+  "title": "New York birth records, 1910-1940",
+  "record_type": "birth records",
+  "region": "New York",
+  "era": "1910-1940",
+  "topic": "factory workers",
+  "description": "Digitized birth records from New York covering 1910-1940, with entries about factory workers."
+ },
+ {
+  "id": "col-0099",
+  "title": "Germany death records, 1910-1940",
+  "record_type": "death records",
+  "region": "Germany",
+  "era": "1910-1940",
+  "topic": "coal mining towns",
+  "description": "Digitized death records from Germany covering 1910-1940, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0100",
+  "title": "New York military service files, 1850-1880",
+  "record_type": "military service files",
+  "region": "New York",
+  "era": "1850-1880",
+  "topic": "railroad workers",
+  "description": "Digitized military service files from New York covering 1850-1880, with entries about railroad workers."
+ },
+ {
+  "id": "col-0101",
+  "title": "Italy military service files, 1880-1910",
+  "record_type": "military service files",
+  "region": "Italy",
+  "era": "1880-1910",
+  "topic": "farming families",
+  "description": "Digitized military service files from Italy covering 1880-1910, with entries about farming families."
+ },
+ {
+  "id": "col-0102",
+  "title": "Ohio military service files, 1910-1940",
+  "record_type": "military service files",
+  "region": "Ohio",
+  "era": "1910-1940",
+  "topic": "fishing villages",
+  "description": "Digitized military service files from Ohio covering 1910-1940, with entries about fishing villages."
+ },
+ {
+  "id": "col-0103",
+  "title": "New York census, 1880-1910",
+  "record_type": "census",
+  "region": "New York",
+  "era": "1880-1910",
+  "topic": "orphanages",
+  "description": "Digitized census from New York covering 1880-1910, with entries about orphanages."
+ },
+ {
+  "id": "col-0104",
+  "title": "Italy church registers, 1800-1850",
+  "record_type": "church registers",
+  "region": "Italy",
+  "era": "1800-1850",
+  "topic": "veterans",
+  "description": "Digitized church registers from Italy covering 1800-1850, with entries about veterans."
+ },
+ {
+  "id": "col-0105",
+  "title": "Italy birth records, 1880-1910",
+  "record_type": "birth records",
+  "region": "Italy",
+  "era": "1880-1910",
+  "topic": "orphanages",
+  "description": "Digitized birth records from Italy covering 1880-1910, with entries about orphanages."
+ },
+ {
+  "id": "col-0106",
+  "title": "Germany census, 1880-1910",
+  "record_type": "census",
+  "region": "Germany",
+  "era": "1880-1910",
+  "topic": "factory workers",
+  "description": "Digitized census from Germany covering 1880-1910, with entries about factory workers."
+ },
+ {
+  "id": "col-0107",
+  "title": "Quebec city directories, 1880-1910",
+  "record_type": "city directories",
+  "region": "Quebec",
+  "era": "1880-1910",
+  "topic": "coal mining towns",
+  "description": "Digitized city directories from Quebec covering 1880-1910, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0108",
+  "title": "Ohio marriage records, 1940-1970",
+  "record_type": "marriage records",
+  "region": "Ohio",
+  "era": "1940-1970",
+  "topic": "fishing villages",
+  "description": "Digitized marriage records from Ohio covering 1940-1970, with entries about fishing villages."
+ },
+ {
+  "id": "col-0109",
+  "title": "Italy military service files, 1880-1910",
+  "record_type": "military service files",
+  "region": "Italy",
+  "era": "1880-1910",
+  "topic": "farming families",
+  "description": "Digitized military service files from Italy covering 1880-1910, with entries about farming families."
+ },
+ {
+  "id": "col-0110",
+  "title": "New York marriage records, 1800-1850",
+  "record_type": "marriage records",
+  "region": "New York",
+  "era": "1800-1850",
+  "topic": "orphanages",
+  "description": "Digitized marriage records from New York covering 1800-1850, with entries about orphanages."
+ },
+ {
+  "id": "col-0111",
+  "title": "Quebec census, 1800-1850",
+  "record_type": "census",
+  "region": "Quebec",
+  "era": "1800-1850",
+  "topic": "orphanages",
+  "description": "Digitized census from Quebec covering 1800-1850, with entries about orphanages."
+ },
+ {
+  "id": "col-0112",
+  "title": "California birth records, 1850-1880",
+  "record_type": "birth records",
+  "region": "California",
+  "era": "1850-1880",
+  "topic": "port arrivals",
+  "description": "Digitized birth records from California covering 1850-1880, with entries about port arrivals."
+ },
+ {
+  "id": "col-0113",
+  "title": "Italy immigration manifests, 1910-1940",
+  "record_type": "immigration manifests",
+  "region": "Italy",
+  "era": "1910-1940",
+  "topic": "farming families",
+  "description": "Digitized immigration manifests from Italy covering 1910-1940, with entries about farming families."
+ },
+ {
+  "id": "col-0114",
+  "title": "Ohio military service files, 1910-1940",
+  "record_type": "military service files",
+  "region": "Ohio",
+  "era": "1910-1940",
+  "topic": "orphanages",
+  "description": "Digitized military service files from Ohio covering 1910-1940, with entries about orphanages."
+ },
+ {
+  "id": "col-0115",
+  "title": "Germany land deeds, 1800-1850",
+  "record_type": "land deeds",
+  "region": "Germany",
+  "era": "1800-1850",
+  "topic": "veterans",
+  "description": "Digitized land deeds from Germany covering 1800-1850, with entries about veterans."
+ },
+ {
+  "id": "col-0116",
+  "title": "Germany birth records, 1880-1910",
+  "record_type": "birth records",
+  "region": "Germany",
+  "era": "1880-1910",
+  "topic": "farming families",
+  "description": "Digitized birth records from Germany covering 1880-1910, with entries about farming families."
+ },
+ {
+  "id": "col-0117",
+  "title": "Mexico marriage records, 1880-1910",
+  "record_type": "marriage records",
+  "region": "Mexico",
+  "era": "1880-1910",
+  "topic": "orphanages",
+  "description": "Digitized marriage records from Mexico covering 1880-1910, with entries about orphanages."
+ },
+ {
+  "id": "col-0118",
+  "title": "Mexico church registers, 1880-1910",
+  "record_type": "church registers",
+  "region": "Mexico",
+  "era": "1880-1910",
+  "topic": "fishing villages",
+  "description": "Digitized church registers from Mexico covering 1880-1910, with entries about fishing villages."
+ },
+ {
+  "id": "col-0119",
+  "title": "Quebec church registers, 1850-1880",
+  "record_type": "church registers",
+  "region": "Quebec",
+  "era": "1850-1880",
+  "topic": "orphanages",
+  "description": "Digitized church registers from Quebec covering 1850-1880, with entries about orphanages."
+ },
+ {
+  "id": "col-0120",
+  "title": "Ireland military service files, 1880-1910",
+  "record_type": "military service files",
+  "region": "Ireland",
+  "era": "1880-1910",
+  "topic": "farming families",
+  "description": "Digitized military service files from Ireland covering 1880-1910, with entries about farming families."
+ },
+ {
+  "id": "col-0121",
+  "title": "Ireland census, 1940-1970",
+  "record_type": "census",
+  "region": "Ireland",
+  "era": "1940-1970",
+  "topic": "veterans",
+  "description": "Digitized census from Ireland covering 1940-1970, with entries about veterans."
+ },
+ {
+  "id": "col-0122",
+  "title": "Texas church registers, 1850-1880",
+  "record_type": "church registers",
+  "region": "Texas",
+  "era": "1850-1880",
+  "topic": "fishing villages",
+  "description": "Digitized church registers from Texas covering 1850-1880, with entries about fishing villages."
+ },
+ {
+  "id": "col-0123",
+  "title": "Quebec birth records, 1910-1940",
+  "record_type": "birth records",
+  "region": "Quebec",
+  "era": "1910-1940",
+  "topic": "fishing villages",
+  "description": "Digitized birth records from Quebec covering 1910-1940, with entries about fishing villages."
+ },
+ {
+  "id": "col-0124",
+  "title": "New York church registers, 1940-1970",
+  "record_type": "church registers",
+  "region": "New York",
+  "era": "1940-1970",
+  "topic": "orphanages",
+  "description": "Digitized church registers from New York covering 1940-1970, with entries about orphanages."
+ },
+ {
+  "id": "col-0125",
+  "title": "Mexico death records, 1880-1910",
+  "record_type": "death records",
+  "region": "Mexico",
+  "era": "1880-1910",
+  "topic": "veterans",
+  "description": "Digitized death records from Mexico covering 1880-1910, with entries about veterans."
+ },
+ {
+  "id": "col-0126",
+  "title": "New York marriage records, 1880-1910",
+  "record_type": "marriage records",
+  "region": "New York",
+  "era": "1880-1910",
+  "topic": "farming families",
+  "description": "Digitized marriage records from New York covering 1880-1910, with entries about farming families."
+ },
+ {
+  "id": "col-0127",
+  "title": "Ireland marriage records, 1800-1850",
+  "record_type": "marriage records",
+  "region": "Ireland",
+  "era": "1800-1850",
+  "topic": "orphanages",
+  "description": "Digitized marriage records from Ireland covering 1800-1850, with entries about orphanages."
+ },
+ {
+  "id": "col-0128",
+  "title": "Germany city directories, 1800-1850",
+  "record_type": "city directories",
+  "region": "Germany",
+  "era": "1800-1850",
+  "topic": "port arrivals",
+  "description": "Digitized city directories from Germany covering 1800-1850, with entries about port arrivals."
+ },
+ {
+  "id": "col-0129",
+  "title": "Ohio city directories, 1880-1910",
+  "record_type": "city directories",
+  "region": "Ohio",
+  "era": "1880-1910",
+  "topic": "veterans",
+  "description": "Digitized city directories from Ohio covering 1880-1910, with entries about veterans."
+ },
+ {
+  "id": "col-0130",
+  "title": "Ireland immigration manifests, 1910-1940",
+  "record_type": "immigration manifests",
+  "region": "Ireland",
+  "era": "1910-1940",
+  "topic": "factory workers",
+  "description": "Digitized immigration manifests from Ireland covering 1910-1940, with entries about factory workers."
+ },
+ {
+  "id": "col-0131",
+  "title": "Sweden marriage records, 1910-1940",
+  "record_type": "marriage records",
+  "region": "Sweden",
+  "era": "1910-1940",
+  "topic": "farming families",
+  "description": "Digitized marriage records from Sweden covering 1910-1940, with entries about farming families."
+ },
+ {
+  "id": "col-0132",
+  "title": "Poland immigration manifests, 1880-1910",
+  "record_type": "immigration manifests",
+  "region": "Poland",
+  "era": "1880-1910",
+  "topic": "railroad workers",
+  "description": "Digitized immigration manifests from Poland covering 1880-1910, with entries about railroad workers."
+ },
+ {
+  "id": "col-0133",
+  "title": "Ireland death records, 1880-1910",
+  "record_type": "death records",
+  "region": "Ireland",
+  "era": "1880-1910",
+  "topic": "veterans",
+  "description": "Digitized death records from Ireland covering 1880-1910, with entries about veterans."
+ },
+ {
+  "id": "col-0134",
+  "title": "Germany military service files, 1800-1850",
+  "record_type": "military service files",
+  "region": "Germany",
+  "era": "1800-1850",
+  "topic": "railroad workers",
+  "description": "Digitized military service files from Germany covering 1800-1850, with entries about railroad workers."
+ },
+ {
+  "id": "col-0135",
+  "title": "Italy city directories, 1910-1940",
+  "record_type": "city directories",
+  "region": "Italy",
+  "era": "1910-1940",
+  "topic": "orphanages",
+  "description": "Digitized city directories from Italy covering 1910-1940, with entries about orphanages."
+ },
+ {
+  "id": "col-0136",
+  "title": "Quebec church registers, 1850-1880",
+  "record_type": "church registers",
+  "region": "Quebec",
+  "era": "1850-1880",
+  "topic": "veterans",
+  "description": "Digitized church registers from Quebec covering 1850-1880, with entries about veterans."
+ },
+ {
+  "id": "col-0137",
+  "title": "Ireland church registers, 1800-1850",
+  "record_type": "church registers",
+  "region": "Ireland",
+  "era": "1800-1850",
+  "topic": "orphanages",
+  "description": "Digitized church registers from Ireland covering 1800-1850, with entries about orphanages."
+ },
+ {
+  "id": "col-0138",
+  "title": "Germany birth records, 1910-1940",
+  "record_type": "birth records",
+  "region": "Germany",
+  "era": "1910-1940",
+  "topic": "farming families",
+  "description": "Digitized birth records from Germany covering 1910-1940, with entries about farming families."
+ },
+ {
+  "id": "col-0139",
+  "title": "Ireland city directories, 1880-1910",
+  "record_type": "city directories",
+  "region": "Ireland",
+  "era": "1880-1910",
+  "topic": "orphanages",
+  "description": "Digitized city directories from Ireland covering 1880-1910, with entries about orphanages."
+ },
+ {
+  "id": "col-0140",
+  "title": "Italy death records, 1940-1970",
+  "record_type": "death records",
+  "region": "Italy",
+  "era": "1940-1970",
+  "topic": "factory workers",
+  "description": "Digitized death records from Italy covering 1940-1970, with entries about factory workers."
+ },
+ {
+  "id": "col-0141",
+  "title": "New York land deeds, 1880-1910",
+  "record_type": "land deeds",
+  "region": "New York",
+  "era": "1880-1910",
+  "topic": "fishing villages",
+  "description": "Digitized land deeds from New York covering 1880-1910, with entries about fishing villages."
+ },
+ {
+  "id": "col-0142",
+  "title": "Sweden marriage records, 1940-1970",
+  "record_type": "marriage records",
+  "region": "Sweden",
+  "era": "1940-1970",
+  "topic": "factory workers",
+  "description": "Digitized marriage records from Sweden covering 1940-1970, with entries about factory workers."
+ },
+ {
+  "id": "col-0143",
+  "title": "Scotland census, 1940-1970",
+  "record_type": "census",
+  "region": "Scotland",
+  "era": "1940-1970",
+  "topic": "coal mining towns",
+  "description": "Digitized census from Scotland covering 1940-1970, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0144",
+  "title": "Germany church registers, 1940-1970",
+  "record_type": "church registers",
+  "region": "Germany",
+  "era": "1940-1970",
+  "topic": "farming families",
+  "description": "Digitized church registers from Germany covering 1940-1970, with entries about farming families."
+ },
+ {
+  "id": "col-0145",
+  "title": "Scotland land deeds, 1850-1880",
+  "record_type": "land deeds",
+  "region": "Scotland",
+  "era": "1850-1880",
+  "topic": "port arrivals",
+  "description": "Digitized land deeds from Scotland covering 1850-1880, with entries about port arrivals."
+ },
+ {
+  "id": "col-0146",
+  "title": "Ireland census, 1850-1880",
+  "record_type": "census",
+  "region": "Ireland",
+  "era": "1850-1880",
+  "topic": "railroad workers",
+  "description": "Digitized census from Ireland covering 1850-1880, with entries about railroad workers."
+ },
+ {
+  "id": "col-0147",
+  "title": "New York birth records, 1910-1940",
+  "record_type": "birth records",
+  "region": "New York",
+  "era": "1910-1940",
+  "topic": "farming families",
+  "description": "Digitized birth records from New York covering 1910-1940, with entries about farming families."
+ },
+ {
+  "id": "col-0148",
+  "title": "Quebec census, 1940-1970",
+  "record_type": "census",
+  "region": "Quebec",
+  "era": "1940-1970",
+  "topic": "veterans",
+  "description": "Digitized census from Quebec covering 1940-1970, with entries about veterans."
+ },
+ {
+  "id": "col-0149",
+  "title": "Sweden newspapers, 1800-1850",
+  "record_type": "newspapers",
+  "region": "Sweden",
+  "era": "1800-1850",
+  "topic": "fishing villages",
+  "description": "Digitized newspapers from Sweden covering 1800-1850, with entries about fishing villages."
+ },
+ {
+  "id": "col-0150",
+  "title": "Scotland birth records, 1940-1970",
+  "record_type": "birth records",
+  "region": "Scotland",
+  "era": "1940-1970",
+  "topic": "port arrivals",
+  "description": "Digitized birth records from Scotland covering 1940-1970, with entries about port arrivals."
+ },
+ {
+  "id": "col-0151",
+  "title": "Italy church registers, 1910-1940",
+  "record_type": "church registers",
+  "region": "Italy",
+  "era": "1910-1940",
+  "topic": "orphanages",
+  "description": "Digitized church registers from Italy covering 1910-1940, with entries about orphanages."
+ },
+ {
+  "id": "col-0152",
+  "title": "Sweden birth records, 1850-1880",
+  "record_type": "birth records",
+  "region": "Sweden",
+  "era": "1850-1880",
+  "topic": "veterans",
+  "description": "Digitized birth records from Sweden covering 1850-1880, with entries about veterans."
+ },
+ {
+  "id": "col-0153",
+  "title": "Scotland death records, 1910-1940",
+  "record_type": "death records",
+  "region": "Scotland",
+  "era": "1910-1940",
+  "topic": "fishing villages",
+  "description": "Digitized death records from Scotland covering 1910-1940, with entries about fishing villages."
+ },
+ {
+  "id": "col-0154",
+  "title": "Italy city directories, 1910-1940",
+  "record_type": "city directories",
+  "region": "Italy",
+  "era": "1910-1940",
+  "topic": "orphanages",
+  "description": "Digitized city directories from Italy covering 1910-1940, with entries about orphanages."
+ },
+ {
+  "id": "col-0155",
+  "title": "California census, 1850-1880",
+  "record_type": "census",
+  "region": "California",
+  "era": "1850-1880",
+  "topic": "port arrivals",
+  "description": "Digitized census from California covering 1850-1880, with entries about port arrivals."
+ },
+ {
+  "id": "col-0156",
+  "title": "Germany land deeds, 1880-1910",
+  "record_type": "land deeds",
+  "region": "Germany",
+  "era": "1880-1910",
+  "topic": "orphanages",
+  "description": "Digitized land deeds from Germany covering 1880-1910, with entries about orphanages."
+ },
+ {
+  "id": "col-0157",
+  "title": "California immigration manifests, 1940-1970",
+  "record_type": "immigration manifests",
+  "region": "California",
+  "era": "1940-1970",
+  "topic": "factory workers",
+  "description": "Digitized immigration manifests from California covering 1940-1970, with entries about factory workers."
+ },
+ {
+  "id": "col-0158",
+  "title": "Texas census, 1800-1850",
+  "record_type": "census",
+  "region": "Texas",
+  "era": "1800-1850",
+  "topic": "fishing villages",
+  "description": "Digitized census from Texas covering 1800-1850, with entries about fishing villages."
+ },
+ {
+  "id": "col-0159",
+  "title": "Quebec immigration manifests, 1800-1850",
+  "record_type": "immigration manifests",
+  "region": "Quebec",
+  "era": "1800-1850",
+  "topic": "veterans",
+  "description": "Digitized immigration manifests from Quebec covering 1800-1850, with entries about veterans."
+ },
+ {
+  "id": "col-0160",
+  "title": "Sweden newspapers, 1940-1970",
+  "record_type": "newspapers",
+  "region": "Sweden",
+  "era": "1940-1970",
+  "topic": "orphanages",
+  "description": "Digitized newspapers from Sweden covering 1940-1970, with entries about orphanages."
+ },
+ {
+  "id": "col-0161",
+  "title": "Texas newspapers, 1910-1940",
+  "record_type": "newspapers",
+  "region": "Texas",
+  "era": "1910-1940",
+  "topic": "port arrivals",
+  "description": "Digitized newspapers from Texas covering 1910-1940, with entries about port arrivals."
+ },
+ {
+  "id": "col-0162",
+  "title": "Mexico church registers, 1880-1910",
+  "record_type": "church registers",
+  "region": "Mexico",
+  "era": "1880-1910",
+  "topic": "port arrivals",
+  "description": "Digitized church registers from Mexico covering 1880-1910, with entries about port arrivals."
+ },
+ {
+  "id": "col-0163",
+  "title": "Ireland newspapers, 1880-1910",
+  "record_type": "newspapers",
+  "region": "Ireland",
+  "era": "1880-1910",
+  "topic": "fishing villages",
+  "description": "Digitized newspapers from Ireland covering 1880-1910, with entries about fishing villages."
+ },
+ {
+  "id": "col-0164",
+  "title": "Ohio birth records, 1910-1940",
+  "record_type": "birth records",
+  "region": "Ohio",
+  "era": "1910-1940",
+  "topic": "orphanages",
+  "description": "Digitized birth records from Ohio covering 1910-1940, with entries about orphanages."
+ },
+ {
+  "id": "col-0165",
+  "title": "Mexico city directories, 1850-1880",
+  "record_type": "city directories",
+  "region": "Mexico",
+  "era": "1850-1880",
+  "topic": "port arrivals",
+  "description": "Digitized city directories from Mexico covering 1850-1880, with entries about port arrivals."
+ },
+ {
+  "id": "col-0166",
+  "title": "Italy land deeds, 1850-1880",
+  "record_type": "land deeds",
+  "region": "Italy",
+  "era": "1850-1880",
+  "topic": "orphanages",
+  "description": "Digitized land deeds from Italy covering 1850-1880, with entries about orphanages."
+ },
+ {
+  "id": "col-0167",
+  "title": "Germany military service files, 1940-1970",
+  "record_type": "military service files",
+  "region": "Germany",
+  "era": "1940-1970",
+  "topic": "orphanages",
+  "description": "Digitized military service files from Germany covering 1940-1970, with entries about orphanages."
+ },
+ {
+  "id": "col-0168",
+  "title": "Scotland birth records, 1880-1910",
+  "record_type": "birth records",
+  "region": "Scotland",
+  "era": "1880-1910",
+  "topic": "veterans",
+  "description": "Digitized birth records from Scotland covering 1880-1910, with entries about veterans."
+ },
+ {
+  "id": "col-0169",
+  "title": "Texas newspapers, 1910-1940",
+  "record_type": "newspapers",
+  "region": "Texas",
+  "era": "1910-1940",
+  "topic": "farming families",
+  "description": "Digitized newspapers from Texas covering 1910-1940, with entries about farming families."
+ },
+ {
+  "id": "col-0170",
+  "title": "Ireland marriage records, 1910-1940",
+  "record_type": "marriage records",
+  "region": "Ireland",
+  "era": "1910-1940",
+  "topic": "fishing villages",
+  "description": "Digitized marriage records from Ireland covering 1910-1940, with entries about fishing villages."
+ },
+ {
+  "id": "col-0171",
+  "title": "Sweden city directories, 1850-1880",
+  "record_type": "city directories",
+  "region": "Sweden",
+  "era": "1850-1880",
+  "topic": "coal mining towns",
+  "description": "Digitized city directories from Sweden covering 1850-1880, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0172",
+  "title": "New York military service files, 1880-1910",
+  "record_type": "military service files",
+  "region": "New York",
+  "era": "1880-1910",
+  "topic": "port arrivals",
+  "description": "Digitized military service files from New York covering 1880-1910, with entries about port arrivals."
+ },
+ {
+  "id": "col-0173",
+  "title": "Ireland military service files, 1880-1910",
+  "record_type": "military service files",
+  "region": "Ireland",
+  "era": "1880-1910",
+  "topic": "railroad workers",
+  "description": "Digitized military service files from Ireland covering 1880-1910, with entries about railroad workers."
+ },
+ {
+  "id": "col-0174",
+  "title": "Italy city directories, 1850-1880",
+  "record_type": "city directories",
+  "region": "Italy",
+  "era": "1850-1880",
+  "topic": "farming families",
+  "description": "Digitized city directories from Italy covering 1850-1880, with entries about farming families."
+ },
+ {
+  "id": "col-0175",
+  "title": "Sweden immigration manifests, 1880-1910",
+  "record_type": "immigration manifests",
+  "region": "Sweden",
+  "era": "1880-1910",
+  "topic": "port arrivals",
+  "description": "Digitized immigration manifests from Sweden covering 1880-1910, with entries about port arrivals."
+ },
+ {
+  "id": "col-0176",
+  "title": "New York city directories, 1940-1970",
+  "record_type": "city directories",
+  "region": "New York",
+  "era": "1940-1970",
+  "topic": "port arrivals",
+  "description": "Digitized city directories from New York covering 1940-1970, with entries about port arrivals."
+ },
+ {
+  "id": "col-0177",
+  "title": "New York military service files, 1880-1910",
+  "record_type": "military service files",
+  "region": "New York",
+  "era": "1880-1910",
+  "topic": "farming families",
+  "description": "Digitized military service files from New York covering 1880-1910, with entries about farming families."
+ },
+ {
+  "id": "col-0178",
+  "title": "Italy immigration manifests, 1800-1850",
+  "record_type": "immigration manifests",
+  "region": "Italy",
+  "era": "1800-1850",
+  "topic": "orphanages",
+  "description": "Digitized immigration manifests from Italy covering 1800-1850, with entries about orphanages."
+ },
+ {
+  "id": "col-0179",
+  "title": "Mexico marriage records, 1880-1910",
+  "record_type": "marriage records",
+  "region": "Mexico",
+  "era": "1880-1910",
+  "topic": "coal mining towns",
+  "description": "Digitized marriage records from Mexico covering 1880-1910, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0180",
+  "title": "Poland church registers, 1850-1880",
+  "record_type": "church registers",
+  "region": "Poland",
+  "era": "1850-1880",
+  "topic": "railroad workers",
+  "description": "Digitized church registers from Poland covering 1850-1880, with entries about railroad workers."
+ },
+ {
+  "id": "col-0181",
+  "title": "Ireland city directories, 1910-1940",
+  "record_type": "city directories",
+  "region": "Ireland",
+  "era": "1910-1940",
+  "topic": "veterans",
+  "description": "Digitized city directories from Ireland covering 1910-1940, with entries about veterans."
+ },
+ {
+  "id": "col-0182",
+  "title": "Ireland birth records, 1910-1940",
+  "record_type": "birth records",
+  "region": "Ireland",
+  "era": "1910-1940",
+  "topic": "fishing villages",
+  "description": "Digitized birth records from Ireland covering 1910-1940, with entries about fishing villages."
+ },
+ {
+  "id": "col-0183",
+  "title": "Germany land deeds, 1880-1910",
+  "record_type": "land deeds",
+  "region": "Germany",
+  "era": "1880-1910",
+  "topic": "fishing villages",
+  "description": "Digitized land deeds from Germany covering 1880-1910, with entries about fishing villages."
+ },
+ {
+  "id": "col-0184",
+  "title": "Ohio census, 1850-1880",
+  "record_type": "census",
+  "region": "Ohio",
+  "era": "1850-1880",
+  "topic": "factory workers",
+  "description": "Digitized census from Ohio covering 1850-1880, with entries about factory workers."
+ },
+ {
+  "id": "col-0185",
+  "title": "New York newspapers, 1880-1910",
+  "record_type": "newspapers",
+  "region": "New York",
+  "era": "1880-1910",
+  "topic": "orphanages",
+  "description": "Digitized newspapers from New York covering 1880-1910, with entries about orphanages."
+ },
+ {
+  "id": "col-0186",
+  "title": "Sweden immigration manifests, 1880-1910",
+  "record_type": "immigration manifests",
+  "region": "Sweden",
+  "era": "1880-1910",
+  "topic": "coal mining towns",
+  "description": "Digitized immigration manifests from Sweden covering 1880-1910, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0187",
+  "title": "Sweden death records, 1910-1940",
+  "record_type": "death records",
+  "region": "Sweden",
+  "era": "1910-1940",
+  "topic": "coal mining towns",
+  "description": "Digitized death records from Sweden covering 1910-1940, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0188",
+  "title": "Germany birth records, 1850-1880",
+  "record_type": "birth records",
+  "region": "Germany",
+  "era": "1850-1880",
+  "topic": "port arrivals",
+  "description": "Digitized birth records from Germany covering 1850-1880, with entries about port arrivals."
+ },
+ {
+  "id": "col-0189",
+  "title": "Ohio death records, 1910-1940",
+  "record_type": "death records",
+  "region": "Ohio",
+  "era": "1910-1940",
+  "topic": "veterans",
+  "description": "Digitized death records from Ohio covering 1910-1940, with entries about veterans."
+ },
+ {
+  "id": "col-0190",
+  "title": "Poland newspapers, 1910-1940",
+  "record_type": "newspapers",
+  "region": "Poland",
+  "era": "1910-1940",
+  "topic": "coal mining towns",
+  "description": "Digitized newspapers from Poland covering 1910-1940, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0191",
+  "title": "Ohio marriage records, 1850-1880",
+  "record_type": "marriage records",
+  "region": "Ohio",
+  "era": "1850-1880",
+  "topic": "veterans",
+  "description": "Digitized marriage records from Ohio covering 1850-1880, with entries about veterans."
+ },
+ {
+  "id": "col-0192",
+  "title": "Germany birth records, 1880-1910",
+  "record_type": "birth records",
+  "region": "Germany",
+  "era": "1880-1910",
+  "topic": "port arrivals",
+  "description": "Digitized birth records from Germany covering 1880-1910, with entries about port arrivals."
+ },
+ {
+  "id": "col-0193",
+  "title": "Mexico military service files, 1880-1910",
+  "record_type": "military service files",
+  "region": "Mexico",
+  "era": "1880-1910",
+  "topic": "orphanages",
+  "description": "Digitized military service files from Mexico covering 1880-1910, with entries about orphanages."
+ },
+ {
+  "id": "col-0194",
+  "title": "Mexico land deeds, 1800-1850",
+  "record_type": "land deeds",
+  "region": "Mexico",
+  "era": "1800-1850",
+  "topic": "coal mining towns",
+  "description": "Digitized land deeds from Mexico covering 1800-1850, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0195",
+  "title": "New York city directories, 1940-1970",
+  "record_type": "city directories",
+  "region": "New York",
+  "era": "1940-1970",
+  "topic": "veterans",
+  "description": "Digitized city directories from New York covering 1940-1970, with entries about veterans."
+ },
+ {
+  "id": "col-0196",
+  "title": "Sweden city directories, 1880-1910",
+  "record_type": "city directories",
+  "region": "Sweden",
+  "era": "1880-1910",
+  "topic": "farming families",
+  "description": "Digitized city directories from Sweden covering 1880-1910, with entries about farming families."
+ },
+ {
+  "id": "col-0197",
+  "title": "Sweden newspapers, 1940-1970",
+  "record_type": "newspapers",
+  "region": "Sweden",
+  "era": "1940-1970",
+  "topic": "railroad workers",
+  "description": "Digitized newspapers from Sweden covering 1940-1970, with entries about railroad workers."
+ },
+ {
+  "id": "col-0198",
+  "title": "Quebec marriage records, 1940-1970",
+  "record_type": "marriage records",
+  "region": "Quebec",
+  "era": "1940-1970",
+  "topic": "veterans",
+  "description": "Digitized marriage records from Quebec covering 1940-1970, with entries about veterans."
+ },
+ {
+  "id": "col-0199",
+  "title": "Sweden birth records, 1850-1880",
+  "record_type": "birth records",
+  "region": "Sweden",
+  "era": "1850-1880",
+  "topic": "coal mining towns",
+  "description": "Digitized birth records from Sweden covering 1850-1880, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0200",
+  "title": "Quebec city directories, 1910-1940",
+  "record_type": "city directories",
+  "region": "Quebec",
+  "era": "1910-1940",
+  "topic": "coal mining towns",
+  "description": "Digitized city directories from Quebec covering 1910-1940, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0201",
+  "title": "Ireland immigration manifests, 1850-1880",
+  "record_type": "immigration manifests",
+  "region": "Ireland",
+  "era": "1850-1880",
+  "topic": "farming families",
+  "description": "Digitized immigration manifests from Ireland covering 1850-1880, with entries about farming families."
+ },
+ {
+  "id": "col-0202",
+  "title": "Scotland city directories, 1910-1940",
+  "record_type": "city directories",
+  "region": "Scotland",
+  "era": "1910-1940",
+  "topic": "fishing villages",
+  "description": "Digitized city directories from Scotland covering 1910-1940, with entries about fishing villages."
+ },
+ {
+  "id": "col-0203",
+  "title": "Italy census, 1910-1940",
+  "record_type": "census",
+  "region": "Italy",
+  "era": "1910-1940",
+  "topic": "fishing villages",
+  "description": "Digitized census from Italy covering 1910-1940, with entries about fishing villages."
+ },
+ {
+  "id": "col-0204",
+  "title": "Mexico newspapers, 1800-1850",
+  "record_type": "newspapers",
+  "region": "Mexico",
+  "era": "1800-1850",
+  "topic": "veterans",
+  "description": "Digitized newspapers from Mexico covering 1800-1850, with entries about veterans."
+ },
+ {
+  "id": "col-0205",
+  "title": "Germany marriage records, 1940-1970",
+  "record_type": "marriage records",
+  "region": "Germany",
+  "era": "1940-1970",
+  "topic": "port arrivals",
+  "description": "Digitized marriage records from Germany covering 1940-1970, with entries about port arrivals."
+ },
+ {
+  "id": "col-0206",
+  "title": "Italy newspapers, 1940-1970",
+  "record_type": "newspapers",
+  "region": "Italy",
+  "era": "1940-1970",
+  "topic": "farming families",
+  "description": "Digitized newspapers from Italy covering 1940-1970, with entries about farming families."
+ },
+ {
+  "id": "col-0207",
+  "title": "Germany census, 1850-1880",
+  "record_type": "census",
+  "region": "Germany",
+  "era": "1850-1880",
+  "topic": "farming families",
+  "description": "Digitized census from Germany covering 1850-1880, with entries about farming families."
+ },
+ {
+  "id": "col-0208",
+  "title": "Germany immigration manifests, 1880-1910",
+  "record_type": "immigration manifests",
+  "region": "Germany",
+  "era": "1880-1910",
+  "topic": "coal mining towns",
+  "description": "Digitized immigration manifests from Germany covering 1880-1910, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0209",
+  "title": "Italy birth records, 1800-1850",
+  "record_type": "birth records",
+  "region": "Italy",
+  "era": "1800-1850",
+  "topic": "orphanages",
+  "description": "Digitized birth records from Italy covering 1800-1850, with entries about orphanages."
+ },
+ {
+  "id": "col-0210",
+  "title": "California church registers, 1850-1880",
+  "record_type": "church registers",
+  "region": "California",
+  "era": "1850-1880",
+  "topic": "coal mining towns",
+  "description": "Digitized church registers from California covering 1850-1880, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0211",
+  "title": "Mexico immigration manifests, 1940-1970",
+  "record_type": "immigration manifests",
+  "region": "Mexico",
+  "era": "1940-1970",
+  "topic": "farming families",
+  "description": "Digitized immigration manifests from Mexico covering 1940-1970, with entries about farming families."
+ },
+ {
+  "id": "col-0212",
+  "title": "Ohio census, 1880-1910",
+  "record_type": "census",
+  "region": "Ohio",
+  "era": "1880-1910",
+  "topic": "fishing villages",
+  "description": "Digitized census from Ohio covering 1880-1910, with entries about fishing villages."
+ },
+ {
+  "id": "col-0213",
+  "title": "Poland immigration manifests, 1850-1880",
+  "record_type": "immigration manifests",
+  "region": "Poland",
+  "era": "1850-1880",
+  "topic": "fishing villages",
+  "description": "Digitized immigration manifests from Poland covering 1850-1880, with entries about fishing villages."
+ },
+ {
+  "id": "col-0214",
+  "title": "Mexico church registers, 1940-1970",
+  "record_type": "church registers",
+  "region": "Mexico",
+  "era": "1940-1970",
+  "topic": "veterans",
+  "description": "Digitized church registers from Mexico covering 1940-1970, with entries about veterans."
+ },
+ {
+  "id": "col-0215",
+  "title": "New York census, 1880-1910",
+  "record_type": "census",
+  "region": "New York",
+  "era": "1880-1910",
+  "topic": "farming families",
+  "description": "Digitized census from New York covering 1880-1910, with entries about farming families."
+ },
+ {
+  "id": "col-0216",
+  "title": "Mexico census, 1910-1940",
+  "record_type": "census",
+  "region": "Mexico",
+  "era": "1910-1940",
+  "topic": "coal mining towns",
+  "description": "Digitized census from Mexico covering 1910-1940, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0217",
+  "title": "Sweden birth records, 1850-1880",
+  "record_type": "birth records",
+  "region": "Sweden",
+  "era": "1850-1880",
+  "topic": "coal mining towns",
+  "description": "Digitized birth records from Sweden covering 1850-1880, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0218",
+  "title": "Mexico military service files, 1910-1940",
+  "record_type": "military service files",
+  "region": "Mexico",
+  "era": "1910-1940",
+  "topic": "farming families",
+  "description": "Digitized military service files from Mexico covering 1910-1940, with entries about farming families."
+ },
+ {
+  "id": "col-0219",
+  "title": "Scotland military service files, 1910-1940",
+  "record_type": "military service files",
+  "region": "Scotland",
+  "era": "1910-1940",
+  "topic": "railroad workers",
+  "description": "Digitized military service files from Scotland covering 1910-1940, with entries about railroad workers."
+ },
+ {
+  "id": "col-0220",
+  "title": "Mexico city directories, 1800-1850",
+  "record_type": "city directories",
+  "region": "Mexico",
+  "era": "1800-1850",
+  "topic": "orphanages",
+  "description": "Digitized city directories from Mexico covering 1800-1850, with entries about orphanages."
+ },
+ {
+  "id": "col-0221",
+  "title": "Italy church registers, 1850-1880",
+  "record_type": "church registers",
+  "region": "Italy",
+  "era": "1850-1880",
+  "topic": "fishing villages",
+  "description": "Digitized church registers from Italy covering 1850-1880, with entries about fishing villages."
+ },
+ {
+  "id": "col-0222",
+  "title": "Sweden death records, 1850-1880",
+  "record_type": "death records",
+  "region": "Sweden",
+  "era": "1850-1880",
+  "topic": "veterans",
+  "description": "Digitized death records from Sweden covering 1850-1880, with entries about veterans."
+ },
+ {
+  "id": "col-0223",
+  "title": "Mexico newspapers, 1880-1910",
+  "record_type": "newspapers",
+  "region": "Mexico",
+  "era": "1880-1910",
+  "topic": "orphanages",
+  "description": "Digitized newspapers from Mexico covering 1880-1910, with entries about orphanages."
+ },
+ {
+  "id": "col-0224",
+  "title": "California birth records, 1910-1940",
+  "record_type": "birth records",
+  "region": "California",
+  "era": "1910-1940",
+  "topic": "factory workers",
+  "description": "Digitized birth records from California covering 1910-1940, with entries about factory workers."
+ },
+ {
+  "id": "col-0225",
+  "title": "Texas death records, 1910-1940",
+  "record_type": "death records",
+  "region": "Texas",
+  "era": "1910-1940",
+  "topic": "farming families",
+  "description": "Digitized death records from Texas covering 1910-1940, with entries about farming families."
+ },
+ {
+  "id": "col-0226",
+  "title": "Germany land deeds, 1910-1940",
+  "record_type": "land deeds",
+  "region": "Germany",
+  "era": "1910-1940",
+  "topic": "farming families",
+  "description": "Digitized land deeds from Germany covering 1910-1940, with entries about farming families."
+ },
+ {
+  "id": "col-0227",
+  "title": "Ireland death records, 1940-1970",
+  "record_type": "death records",
+  "region": "Ireland",
+  "era": "1940-1970",
+  "topic": "factory workers",
+  "description": "Digitized death records from Ireland covering 1940-1970, with entries about factory workers."
+ },
+ {
+  "id": "col-0228",
+  "title": "Ireland city directories, 1800-1850",
+  "record_type": "city directories",
+  "region": "Ireland",
+  "era": "1800-1850",
+  "topic": "factory workers",
+  "description": "Digitized city directories from Ireland covering 1800-1850, with entries about factory workers."
+ },
+ {
+  "id": "col-0229",
+  "title": "Texas city directories, 1880-1910",
+  "record_type": "city directories",
+  "region": "Texas",
+  "era": "1880-1910",
+  "topic": "port arrivals",
+  "description": "Digitized city directories from Texas covering 1880-1910, with entries about port arrivals."
+ },
+ {
+  "id": "col-0230",
+  "title": "Germany birth records, 1880-1910",
+  "record_type": "birth records",
+  "region": "Germany",
+  "era": "1880-1910",
+  "topic": "veterans",
+  "description": "Digitized birth records from Germany covering 1880-1910, with entries about veterans."
+ },
+ {
+  "id": "col-0231",
+  "title": "Quebec marriage records, 1940-1970",
+  "record_type": "marriage records",
+  "region": "Quebec",
+  "era": "1940-1970",
+  "topic": "fishing villages",
+  "description": "Digitized marriage records from Quebec covering 1940-1970, with entries about fishing villages."
+ },
+ {
+  "id": "col-0232",
+  "title": "Sweden census, 1910-1940",
+  "record_type": "census",
+  "region": "Sweden",
+  "era": "1910-1940",
+  "topic": "railroad workers",
+  "description": "Digitized census from Sweden covering 1910-1940, with entries about railroad workers."
+ },
+ {
+  "id": "col-0233",
+  "title": "Texas military service files, 1850-1880",
+  "record_type": "military service files",
+  "region": "Texas",
+  "era": "1850-1880",
+  "topic": "port arrivals",
+  "description": "Digitized military service files from Texas covering 1850-1880, with entries about port arrivals."
+ },
+ {
+  "id": "col-0234",
+  "title": "Italy census, 1880-1910",
+  "record_type": "census",
+  "region": "Italy",
+  "era": "1880-1910",
+  "topic": "port arrivals",
+  "description": "Digitized census from Italy covering 1880-1910, with entries about port arrivals."
+ },
+ {
+  "id": "col-0235",
+  "title": "New York military service files, 1800-1850",
+  "record_type": "military service files",
+  "region": "New York",
+  "era": "1800-1850",
+  "topic": "veterans",
+  "description": "Digitized military service files from New York covering 1800-1850, with entries about veterans."
+ },
+ {
+  "id": "col-0236",
+  "title": "Poland city directories, 1880-1910",
+  "record_type": "city directories",
+  "region": "Poland",
+  "era": "1880-1910",
+  "topic": "coal mining towns",
+  "description": "Digitized city directories from Poland covering 1880-1910, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0237",
+  "title": "Ireland birth records, 1910-1940",
+  "record_type": "birth records",
+  "region": "Ireland",
+  "era": "1910-1940",
+  "topic": "veterans",
+  "description": "Digitized birth records from Ireland covering 1910-1940, with entries about veterans."
+ },
+ {
+  "id": "col-0238",
+  "title": "Ohio military service files, 1910-1940",
+  "record_type": "military service files",
+  "region": "Ohio",
+  "era": "1910-1940",
+  "topic": "veterans",
+  "description": "Digitized military service files from Ohio covering 1910-1940, with entries about veterans."
+ },
+ {
+  "id": "col-0239",
+  "title": "Poland military service files, 1910-1940",
+  "record_type": "military service files",
+  "region": "Poland",
+  "era": "1910-1940",
+  "topic": "farming families",
+  "description": "Digitized military service files from Poland covering 1910-1940, with entries about farming families."
+ },
+ {
+  "id": "col-0240",
+  "title": "Mexico city directories, 1910-1940",
+  "record_type": "city directories",
+  "region": "Mexico",
+  "era": "1910-1940",
+  "topic": "farming families",
+  "description": "Digitized city directories from Mexico covering 1910-1940, with entries about farming families."
+ },
+ {
+  "id": "col-0241",
+  "title": "Ireland city directories, 1910-1940",
+  "record_type": "city directories",
+  "region": "Ireland",
+  "era": "1910-1940",
+  "topic": "port arrivals",
+  "description": "Digitized city directories from Ireland covering 1910-1940, with entries about port arrivals."
+ },
+ {
+  "id": "col-0242",
+  "title": "Sweden census, 1850-1880",
+  "record_type": "census",
+  "region": "Sweden",
+  "era": "1850-1880",
+  "topic": "port arrivals",
+  "description": "Digitized census from Sweden covering 1850-1880, with entries about port arrivals."
+ },
+ {
+  "id": "col-0243",
+  "title": "Poland land deeds, 1880-1910",
+  "record_type": "land deeds",
+  "region": "Poland",
+  "era": "1880-1910",
+  "topic": "orphanages",
+  "description": "Digitized land deeds from Poland covering 1880-1910, with entries about orphanages."
+ },
+ {
+  "id": "col-0244",
+  "title": "California military service files, 1800-1850",
+  "record_type": "military service files",
+  "region": "California",
+  "era": "1800-1850",
+  "topic": "orphanages",
+  "description": "Digitized military service files from California covering 1800-1850, with entries about orphanages."
+ },
+ {
+  "id": "col-0245",
+  "title": "Sweden military service files, 1880-1910",
+  "record_type": "military service files",
+  "region": "Sweden",
+  "era": "1880-1910",
+  "topic": "farming families",
+  "description": "Digitized military service files from Sweden covering 1880-1910, with entries about farming families."
+ },
+ {
+  "id": "col-0246",
+  "title": "Quebec land deeds, 1800-1850",
+  "record_type": "land deeds",
+  "region": "Quebec",
+  "era": "1800-1850",
+  "topic": "farming families",
+  "description": "Digitized land deeds from Quebec covering 1800-1850, with entries about farming families."
+ },
+ {
+  "id": "col-0247",
+  "title": "Italy death records, 1910-1940",
+  "record_type": "death records",
+  "region": "Italy",
+  "era": "1910-1940",
+  "topic": "fishing villages",
+  "description": "Digitized death records from Italy covering 1910-1940, with entries about fishing villages."
+ },
+ {
+  "id": "col-0248",
+  "title": "Sweden city directories, 1910-1940",
+  "record_type": "city directories",
+  "region": "Sweden",
+  "era": "1910-1940",
+  "topic": "fishing villages",
+  "description": "Digitized city directories from Sweden covering 1910-1940, with entries about fishing villages."
+ },
+ {
+  "id": "col-0249",
+  "title": "Texas marriage records, 1850-1880",
+  "record_type": "marriage records",
+  "region": "Texas",
+  "era": "1850-1880",
+  "topic": "farming families",
+  "description": "Digitized marriage records from Texas covering 1850-1880, with entries about farming families."
+ },
+ {
+  "id": "col-0250",
+  "title": "Scotland immigration manifests, 1850-1880",
+  "record_type": "immigration manifests",
+  "region": "Scotland",
+  "era": "1850-1880",
+  "topic": "veterans",
+  "description": "Digitized immigration manifests from Scotland covering 1850-1880, with entries about veterans."
+ },
+ {
+  "id": "col-0251",
+  "title": "Poland military service files, 1910-1940",
+  "record_type": "military service files",
+  "region": "Poland",
+  "era": "1910-1940",
+  "topic": "railroad workers",
+  "description": "Digitized military service files from Poland covering 1910-1940, with entries about railroad workers."
+ },
+ {
+  "id": "col-0252",
+  "title": "Italy land deeds, 1940-1970",
+  "record_type": "land deeds",
+  "region": "Italy",
+  "era": "1940-1970",
+  "topic": "veterans",
+  "description": "Digitized land deeds from Italy covering 1940-1970, with entries about veterans."
+ },
+ {
+  "id": "col-0253",
+  "title": "Germany city directories, 1850-1880",
+  "record_type": "city directories",
+  "region": "Germany",
+  "era": "1850-1880",
+  "topic": "coal mining towns",
+  "description": "Digitized city directories from Germany covering 1850-1880, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0254",
+  "title": "Quebec birth records, 1800-1850",
+  "record_type": "birth records",
+  "region": "Quebec",
+  "era": "1800-1850",
+  "topic": "fishing villages",
+  "description": "Digitized birth records from Quebec covering 1800-1850, with entries about fishing villages."
+ },
+ {
+  "id": "col-0255",
+  "title": "Ohio church registers, 1880-1910",
+  "record_type": "church registers",
+  "region": "Ohio",
+  "era": "1880-1910",
+  "topic": "factory workers",
+  "description": "Digitized church registers from Ohio covering 1880-1910, with entries about factory workers."
+ },
+ {
+  "id": "col-0256",
+  "title": "Italy city directories, 1800-1850",
+  "record_type": "city directories",
+  "region": "Italy",
+  "era": "1800-1850",
+  "topic": "orphanages",
+  "description": "Digitized city directories from Italy covering 1800-1850, with entries about orphanages."
+ },
+ {
+  "id": "col-0257",
+  "title": "Italy land deeds, 1850-1880",
+  "record_type": "land deeds",
+  "region": "Italy",
+  "era": "1850-1880",
+  "topic": "port arrivals",
+  "description": "Digitized land deeds from Italy covering 1850-1880, with entries about port arrivals."
+ },
+ {
+  "id": "col-0258",
+  "title": "Texas city directories, 1910-1940",
+  "record_type": "city directories",
+  "region": "Texas",
+  "era": "1910-1940",
+  "topic": "factory workers",
+  "description": "Digitized city directories from Texas covering 1910-1940, with entries about factory workers."
+ },
+ {
+  "id": "col-0259",
+  "title": "Germany death records, 1910-1940",
+  "record_type": "death records",
+  "region": "Germany",
+  "era": "1910-1940",
+  "topic": "fishing villages",
+  "description": "Digitized death records from Germany covering 1910-1940, with entries about fishing villages."
+ },
+ {
+  "id": "col-0260",
+  "title": "Quebec land deeds, 1850-1880",
+  "record_type": "land deeds",
+  "region": "Quebec",
+  "era": "1850-1880",
+  "topic": "port arrivals",
+  "description": "Digitized land deeds from Quebec covering 1850-1880, with entries about port arrivals."
+ },
+ {
+  "id": "col-0261",
+  "title": "Sweden immigration manifests, 1880-1910",
+  "record_type": "immigration manifests",
+  "region": "Sweden",
+  "era": "1880-1910",
+  "topic": "orphanages",
+  "description": "Digitized immigration manifests from Sweden covering 1880-1910, with entries about orphanages."
+ },
+ {
+  "id": "col-0262",
+  "title": "Sweden military service files, 1880-1910",
+  "record_type": "military service files",
+  "region": "Sweden",
+  "era": "1880-1910",
+  "topic": "veterans",
+  "description": "Digitized military service files from Sweden covering 1880-1910, with entries about veterans."
+ },
+ {
+  "id": "col-0263",
+  "title": "Mexico newspapers, 1850-1880",
+  "record_type": "newspapers",
+  "region": "Mexico",
+  "era": "1850-1880",
+  "topic": "veterans",
+  "description": "Digitized newspapers from Mexico covering 1850-1880, with entries about veterans."
+ },
+ {
+  "id": "col-0264",
+  "title": "Germany death records, 1880-1910",
+  "record_type": "death records",
+  "region": "Germany",
+  "era": "1880-1910",
+  "topic": "veterans",
+  "description": "Digitized death records from Germany covering 1880-1910, with entries about veterans."
+ },
+ {
+  "id": "col-0265",
+  "title": "Italy military service files, 1910-1940",
+  "record_type": "military service files",
+  "region": "Italy",
+  "era": "1910-1940",
+  "topic": "orphanages",
+  "description": "Digitized military service files from Italy covering 1910-1940, with entries about orphanages."
+ },
+ {
+  "id": "col-0266",
+  "title": "Ohio death records, 1940-1970",
+  "record_type": "death records",
+  "region": "Ohio",
+  "era": "1940-1970",
+  "topic": "veterans",
+  "description": "Digitized death records from Ohio covering 1940-1970, with entries about veterans."
+ },
+ {
+  "id": "col-0267",
+  "title": "Quebec birth records, 1910-1940",
+  "record_type": "birth records",
+  "region": "Quebec",
+  "era": "1910-1940",
+  "topic": "farming families",
+  "description": "Digitized birth records from Quebec covering 1910-1940, with entries about farming families."
+ },
+ {
+  "id": "col-0268",
+  "title": "Ireland birth records, 1910-1940",
+  "record_type": "birth records",
+  "region": "Ireland",
+  "era": "1910-1940",
+  "topic": "veterans",
+  "description": "Digitized birth records from Ireland covering 1910-1940, with entries about veterans."
+ },
+ {
+  "id": "col-0269",
+  "title": "Poland newspapers, 1800-1850",
+  "record_type": "newspapers",
+  "region": "Poland",
+  "era": "1800-1850",
+  "topic": "orphanages",
+  "description": "Digitized newspapers from Poland covering 1800-1850, with entries about orphanages."
+ },
+ {
+  "id": "col-0270",
+  "title": "Italy death records, 1800-1850",
+  "record_type": "death records",
+  "region": "Italy",
+  "era": "1800-1850",
+  "topic": "veterans",
+  "description": "Digitized death records from Italy covering 1800-1850, with entries about veterans."
+ },
+ {
+  "id": "col-0271",
+  "title": "California land deeds, 1850-1880",
+  "record_type": "land deeds",
+  "region": "California",
+  "era": "1850-1880",
+  "topic": "port arrivals",
+  "description": "Digitized land deeds from California covering 1850-1880, with entries about port arrivals."
+ },
+ {
+  "id": "col-0272",
+  "title": "Ohio military service files, 1850-1880",
+  "record_type": "military service files",
+  "region": "Ohio",
+  "era": "1850-1880",
+  "topic": "fishing villages",
+  "description": "Digitized military service files from Ohio covering 1850-1880, with entries about fishing villages."
+ },
+ {
+  "id": "col-0273",
+  "title": "Sweden land deeds, 1800-1850",
+  "record_type": "land deeds",
+  "region": "Sweden",
+  "era": "1800-1850",
+  "topic": "port arrivals",
+  "description": "Digitized land deeds from Sweden covering 1800-1850, with entries about port arrivals."
+ },
+ {
+  "id": "col-0274",
+  "title": "Scotland land deeds, 1940-1970",
+  "record_type": "land deeds",
+  "region": "Scotland",
+  "era": "1940-1970",
+  "topic": "railroad workers",
+  "description": "Digitized land deeds from Scotland covering 1940-1970, with entries about railroad workers."
+ },
+ {
+  "id": "col-0275",
+  "title": "Ireland death records, 1880-1910",
+  "record_type": "death records",
+  "region": "Ireland",
+  "era": "1880-1910",
+  "topic": "railroad workers",
+  "description": "Digitized death records from Ireland covering 1880-1910, with entries about railroad workers."
+ },
+ {
+  "id": "col-0276",
+  "title": "Ireland marriage records, 1850-1880",
+  "record_type": "marriage records",
+  "region": "Ireland",
+  "era": "1850-1880",
+  "topic": "orphanages",
+  "description": "Digitized marriage records from Ireland covering 1850-1880, with entries about orphanages."
+ },
+ {
+  "id": "col-0277",
+  "title": "California census, 1850-1880",
+  "record_type": "census",
+  "region": "California",
+  "era": "1850-1880",
+  "topic": "farming families",
+  "description": "Digitized census from California covering 1850-1880, with entries about farming families."
+ },
+ {
+  "id": "col-0278",
+  "title": "New York military service files, 1880-1910",
+  "record_type": "military service files",
+  "region": "New York",
+  "era": "1880-1910",
+  "topic": "factory workers",
+  "description": "Digitized military service files from New York covering 1880-1910, with entries about factory workers."
+ },
+ {
+  "id": "col-0279",
+  "title": "Sweden land deeds, 1800-1850",
+  "record_type": "land deeds",
+  "region": "Sweden",
+  "era": "1800-1850",
+  "topic": "veterans",
+  "description": "Digitized land deeds from Sweden covering 1800-1850, with entries about veterans."
+ },
+ {
+  "id": "col-0280",
+  "title": "Texas census, 1940-1970",
+  "record_type": "census",
+  "region": "Texas",
+  "era": "1940-1970",
+  "topic": "fishing villages",
+  "description": "Digitized census from Texas covering 1940-1970, with entries about fishing villages."
+ },
+ {
+  "id": "col-0281",
+  "title": "New York birth records, 1800-1850",
+  "record_type": "birth records",
+  "region": "New York",
+  "era": "1800-1850",
+  "topic": "coal mining towns",
+  "description": "Digitized birth records from New York covering 1800-1850, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0282",
+  "title": "Germany church registers, 1940-1970",
+  "record_type": "church registers",
+  "region": "Germany",
+  "era": "1940-1970",
+  "topic": "port arrivals",
+  "description": "Digitized church registers from Germany covering 1940-1970, with entries about port arrivals."
+ },
+ {
+  "id": "col-0283",
+  "title": "New York marriage records, 1880-1910",
+  "record_type": "marriage records",
+  "region": "New York",
+  "era": "1880-1910",
+  "topic": "coal mining towns",
+  "description": "Digitized marriage records from New York covering 1880-1910, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0284",
+  "title": "Quebec immigration manifests, 1880-1910",
+  "record_type": "immigration manifests",
+  "region": "Quebec",
+  "era": "1880-1910",
+  "topic": "coal mining towns",
+  "description": "Digitized immigration manifests from Quebec covering 1880-1910, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0285",
+  "title": "Sweden census, 1940-1970",
+  "record_type": "census",
+  "region": "Sweden",
+  "era": "1940-1970",
+  "topic": "railroad workers",
+  "description": "Digitized census from Sweden covering 1940-1970, with entries about railroad workers."
+ },
+ {
+  "id": "col-0286",
+  "title": "New York city directories, 1800-1850",
+  "record_type": "city directories",
+  "region": "New York",
+  "era": "1800-1850",
+  "topic": "railroad workers",
+  "description": "Digitized city directories from New York covering 1800-1850, with entries about railroad workers."
+ },
+ {
+  "id": "col-0287",
+  "title": "New York death records, 1910-1940",
+  "record_type": "death records",
+  "region": "New York",
+  "era": "1910-1940",
+  "topic": "veterans",
+  "description": "Digitized death records from New York covering 1910-1940, with entries about veterans."
+ },
+ {
+  "id": "col-0288",
+  "title": "New York census, 1850-1880",
+  "record_type": "census",
+  "region": "New York",
+  "era": "1850-1880",
+  "topic": "coal mining towns",
+  "description": "Digitized census from New York covering 1850-1880, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0289",
+  "title": "Italy birth records, 1910-1940",
+  "record_type": "birth records",
+  "region": "Italy",
+  "era": "1910-1940",
+  "topic": "railroad workers",
+  "description": "Digitized birth records from Italy covering 1910-1940, with entries about railroad workers."
+ },
+ {
+  "id": "col-0290",
+  "title": "Germany newspapers, 1850-1880",
+  "record_type": "newspapers",
+  "region": "Germany",
+  "era": "1850-1880",
+  "topic": "farming families",
+  "description": "Digitized newspapers from Germany covering 1850-1880, with entries about farming families."
+ },
+ {
+  "id": "col-0291",
+  "title": "Ohio census, 1850-1880",
+  "record_type": "census",
+  "region": "Ohio",
+  "era": "1850-1880",
+  "topic": "coal mining towns",
+  "description": "Digitized census from Ohio covering 1850-1880, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0292",
+  "title": "California birth records, 1940-1970",
+  "record_type": "birth records",
+  "region": "California",
+  "era": "1940-1970",
+  "topic": "railroad workers",
+  "description": "Digitized birth records from California covering 1940-1970, with entries about railroad workers."
+ },
+ {
+  "id": "col-0293",
+  "title": "Germany church registers, 1850-1880",
+  "record_type": "church registers",
+  "region": "Germany",
+  "era": "1850-1880",
+  "topic": "railroad workers",
+  "description": "Digitized church registers from Germany covering 1850-1880, with entries about railroad workers."
+ },
+ {
+  "id": "col-0294",
+  "title": "Germany immigration manifests, 1940-1970",
+  "record_type": "immigration manifests",
+  "region": "Germany",
+  "era": "1940-1970",
+  "topic": "factory workers",
+  "description": "Digitized immigration manifests from Germany covering 1940-1970, with entries about factory workers."
+ },
+ {
+  "id": "col-0295",
+  "title": "Italy birth records, 1910-1940",
+  "record_type": "birth records",
+  "region": "Italy",
+  "era": "1910-1940",
+  "topic": "fishing villages",
+  "description": "Digitized birth records from Italy covering 1910-1940, with entries about fishing villages."
+ },
+ {
+  "id": "col-0296",
+  "title": "Sweden death records, 1850-1880",
+  "record_type": "death records",
+  "region": "Sweden",
+  "era": "1850-1880",
+  "topic": "farming families",
+  "description": "Digitized death records from Sweden covering 1850-1880, with entries about farming families."
+ },
+ {
+  "id": "col-0297",
+  "title": "Poland newspapers, 1800-1850",
+  "record_type": "newspapers",
+  "region": "Poland",
+  "era": "1800-1850",
+  "topic": "coal mining towns",
+  "description": "Digitized newspapers from Poland covering 1800-1850, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0298",
+  "title": "Scotland birth records, 1940-1970",
+  "record_type": "birth records",
+  "region": "Scotland",
+  "era": "1940-1970",
+  "topic": "factory workers",
+  "description": "Digitized birth records from Scotland covering 1940-1970, with entries about factory workers."
+ },
+ {
+  "id": "col-0299",
+  "title": "California death records, 1910-1940",
+  "record_type": "death records",
+  "region": "California",
+  "era": "1910-1940",
+  "topic": "veterans",
+  "description": "Digitized death records from California covering 1910-1940, with entries about veterans."
+ },
+ {
+  "id": "col-0300",
+  "title": "Germany newspapers, 1940-1970",
+  "record_type": "newspapers",
+  "region": "Germany",
+  "era": "1940-1970",
+  "topic": "veterans",
+  "description": "Digitized newspapers from Germany covering 1940-1970, with entries about veterans."
+ },
+ {
+  "id": "col-0301",
+  "title": "New York census, 1940-1970",
+  "record_type": "census",
+  "region": "New York",
+  "era": "1940-1970",
+  "topic": "factory workers",
+  "description": "Digitized census from New York covering 1940-1970, with entries about factory workers."
+ },
+ {
+  "id": "col-0302",
+  "title": "Poland city directories, 1800-1850",
+  "record_type": "city directories",
+  "region": "Poland",
+  "era": "1800-1850",
+  "topic": "factory workers",
+  "description": "Digitized city directories from Poland covering 1800-1850, with entries about factory workers."
+ },
+ {
+  "id": "col-0303",
+  "title": "Scotland death records, 1850-1880",
+  "record_type": "death records",
+  "region": "Scotland",
+  "era": "1850-1880",
+  "topic": "farming families",
+  "description": "Digitized death records from Scotland covering 1850-1880, with entries about farming families."
+ },
+ {
+  "id": "col-0304",
+  "title": "Quebec church registers, 1800-1850",
+  "record_type": "church registers",
+  "region": "Quebec",
+  "era": "1800-1850",
+  "topic": "railroad workers",
+  "description": "Digitized church registers from Quebec covering 1800-1850, with entries about railroad workers."
+ },
+ {
+  "id": "col-0305",
+  "title": "New York birth records, 1940-1970",
+  "record_type": "birth records",
+  "region": "New York",
+  "era": "1940-1970",
+  "topic": "fishing villages",
+  "description": "Digitized birth records from New York covering 1940-1970, with entries about fishing villages."
+ },
+ {
+  "id": "col-0306",
+  "title": "Quebec church registers, 1880-1910",
+  "record_type": "church registers",
+  "region": "Quebec",
+  "era": "1880-1910",
+  "topic": "coal mining towns",
+  "description": "Digitized church registers from Quebec covering 1880-1910, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0307",
+  "title": "California immigration manifests, 1850-1880",
+  "record_type": "immigration manifests",
+  "region": "California",
+  "era": "1850-1880",
+  "topic": "coal mining towns",
+  "description": "Digitized immigration manifests from California covering 1850-1880, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0308",
+  "title": "Quebec city directories, 1880-1910",
+  "record_type": "city directories",
+  "region": "Quebec",
+  "era": "1880-1910",
+  "topic": "fishing villages",
+  "description": "Digitized city directories from Quebec covering 1880-1910, with entries about fishing villages."
+ },
+ {
+  "id": "col-0309",
+  "title": "Texas church registers, 1850-1880",
+  "record_type": "church registers",
+  "region": "Texas",
+  "era": "1850-1880",
+  "topic": "farming families",
+  "description": "Digitized church registers from Texas covering 1850-1880, with entries about farming families."
+ },
+ {
+  "id": "col-0310",
+  "title": "California census, 1910-1940",
+  "record_type": "census",
+  "region": "California",
+  "era": "1910-1940",
+  "topic": "fishing villages",
+  "description": "Digitized census from California covering 1910-1940, with entries about fishing villages."
+ },
+ {
+  "id": "col-0311",
+  "title": "Texas death records, 1940-1970",
+  "record_type": "death records",
+  "region": "Texas",
+  "era": "1940-1970",
+  "topic": "fishing villages",
+  "description": "Digitized death records from Texas covering 1940-1970, with entries about fishing villages."
+ },
+ {
+  "id": "col-0312",
+  "title": "Texas marriage records, 1910-1940",
+  "record_type": "marriage records",
+  "region": "Texas",
+  "era": "1910-1940",
+  "topic": "port arrivals",
+  "description": "Digitized marriage records from Texas covering 1910-1940, with entries about port arrivals."
+ },
+ {
+  "id": "col-0313",
+  "title": "Germany birth records, 1880-1910",
+  "record_type": "birth records",
+  "region": "Germany",
+  "era": "1880-1910",
+  "topic": "coal mining towns",
+  "description": "Digitized birth records from Germany covering 1880-1910, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0314",
+  "title": "Italy military service files, 1910-1940",
+  "record_type": "military service files",
+  "region": "Italy",
+  "era": "1910-1940",
+  "topic": "farming families",
+  "description": "Digitized military service files from Italy covering 1910-1940, with entries about farming families."
+ },
+ {
+  "id": "col-0315",
+  "title": "Quebec census, 1850-1880",
+  "record_type": "census",
+  "region": "Quebec",
+  "era": "1850-1880",
+  "topic": "port arrivals",
+  "description": "Digitized census from Quebec covering 1850-1880, with entries about port arrivals."
+ },
+ {
+  "id": "col-0316",
+  "title": "Scotland military service files, 1940-1970",
+  "record_type": "military service files",
+  "region": "Scotland",
+  "era": "1940-1970",
+  "topic": "port arrivals",
+  "description": "Digitized military service files from Scotland covering 1940-1970, with entries about port arrivals."
+ },
+ {
+  "id": "col-0317",
+  "title": "Ohio census, 1910-1940",
+  "record_type": "census",
+  "region": "Ohio",
+  "era": "1910-1940",
+  "topic": "factory workers",
+  "description": "Digitized census from Ohio covering 1910-1940, with entries about factory workers."
+ },
+ {
+  "id": "col-0318",
+  "title": "Italy census, 1940-1970",
+  "record_type": "census",
+  "region": "Italy",
+  "era": "1940-1970",
+  "topic": "port arrivals",
+  "description": "Digitized census from Italy covering 1940-1970, with entries about port arrivals."
+ },
+ {
+  "id": "col-0319",
+  "title": "Germany death records, 1910-1940",
+  "record_type": "death records",
+  "region": "Germany",
+  "era": "1910-1940",
+  "topic": "orphanages",
+  "description": "Digitized death records from Germany covering 1910-1940, with entries about orphanages."
+ },
+ {
+  "id": "col-0320",
+  "title": "Quebec marriage records, 1850-1880",
+  "record_type": "marriage records",
+  "region": "Quebec",
+  "era": "1850-1880",
+  "topic": "port arrivals",
+  "description": "Digitized marriage records from Quebec covering 1850-1880, with entries about port arrivals."
+ },
+ {
+  "id": "col-0321",
+  "title": "California military service files, 1880-1910",
+  "record_type": "military service files",
+  "region": "California",
+  "era": "1880-1910",
+  "topic": "factory workers",
+  "description": "Digitized military service files from California covering 1880-1910, with entries about factory workers."
+ },
+ {
+  "id": "col-0322",
+  "title": "California military service files, 1880-1910",
+  "record_type": "military service files",
+  "region": "California",
+  "era": "1880-1910",
+  "topic": "fishing villages",
+  "description": "Digitized military service files from California covering 1880-1910, with entries about fishing villages."
+ },
+ {
+  "id": "col-0323",
+  "title": "Sweden marriage records, 1940-1970",
+  "record_type": "marriage records",
+  "region": "Sweden",
+  "era": "1940-1970",
+  "topic": "fishing villages",
+  "description": "Digitized marriage records from Sweden covering 1940-1970, with entries about fishing villages."
+ },
+ {
+  "id": "col-0324",
+  "title": "California death records, 1880-1910",
+  "record_type": "death records",
+  "region": "California",
+  "era": "1880-1910",
+  "topic": "veterans",
+  "description": "Digitized death records from California covering 1880-1910, with entries about veterans."
+ },
+ {
+  "id": "col-0325",
+  "title": "Poland military service files, 1800-1850",
+  "record_type": "military service files",
+  "region": "Poland",
+  "era": "1800-1850",
+  "topic": "veterans",
+  "description": "Digitized military service files from Poland covering 1800-1850, with entries about veterans."
+ },
+ {
+  "id": "col-0326",
+  "title": "New York marriage records, 1850-1880",
+  "record_type": "marriage records",
+  "region": "New York",
+  "era": "1850-1880",
+  "topic": "orphanages",
+  "description": "Digitized marriage records from New York covering 1850-1880, with entries about orphanages."
+ },
+ {
+  "id": "col-0327",
+  "title": "New York military service files, 1850-1880",
+  "record_type": "military service files",
+  "region": "New York",
+  "era": "1850-1880",
+  "topic": "orphanages",
+  "description": "Digitized military service files from New York covering 1850-1880, with entries about orphanages."
+ },
+ {
+  "id": "col-0328",
+  "title": "Ohio birth records, 1800-1850",
+  "record_type": "birth records",
+  "region": "Ohio",
+  "era": "1800-1850",
+  "topic": "railroad workers",
+  "description": "Digitized birth records from Ohio covering 1800-1850, with entries about railroad workers."
+ },
+ {
+  "id": "col-0329",
+  "title": "Ohio newspapers, 1940-1970",
+  "record_type": "newspapers",
+  "region": "Ohio",
+  "era": "1940-1970",
+  "topic": "port arrivals",
+  "description": "Digitized newspapers from Ohio covering 1940-1970, with entries about port arrivals."
+ },
+ {
+  "id": "col-0330",
+  "title": "Ohio immigration manifests, 1910-1940",
+  "record_type": "immigration manifests",
+  "region": "Ohio",
+  "era": "1910-1940",
+  "topic": "railroad workers",
+  "description": "Digitized immigration manifests from Ohio covering 1910-1940, with entries about railroad workers."
+ },
+ {
+  "id": "col-0331",
+  "title": "New York immigration manifests, 1880-1910",
+  "record_type": "immigration manifests",
+  "region": "New York",
+  "era": "1880-1910",
+  "topic": "factory workers",
+  "description": "Digitized immigration manifests from New York covering 1880-1910, with entries about factory workers."
+ },
+ {
+  "id": "col-0332",
+  "title": "Poland military service files, 1800-1850",
+  "record_type": "military service files",
+  "region": "Poland",
+  "era": "1800-1850",
+  "topic": "fishing villages",
+  "description": "Digitized military service files from Poland covering 1800-1850, with entries about fishing villages."
+ },
+ {
+  "id": "col-0333",
+  "title": "Germany death records, 1940-1970",
+  "record_type": "death records",
+  "region": "Germany",
+  "era": "1940-1970",
+  "topic": "farming families",
+  "description": "Digitized death records from Germany covering 1940-1970, with entries about farming families."
+ },
+ {
+  "id": "col-0334",
+  "title": "Ohio immigration manifests, 1880-1910",
+  "record_type": "immigration manifests",
+  "region": "Ohio",
+  "era": "1880-1910",
+  "topic": "orphanages",
+  "description": "Digitized immigration manifests from Ohio covering 1880-1910, with entries about orphanages."
+ },
+ {
+  "id": "col-0335",
+  "title": "Quebec land deeds, 1880-1910",
+  "record_type": "land deeds",
+  "region": "Quebec",
+  "era": "1880-1910",
+  "topic": "farming families",
+  "description": "Digitized land deeds from Quebec covering 1880-1910, with entries about farming families."
+ },
+ {
+  "id": "col-0336",
+  "title": "Mexico census, 1850-1880",
+  "record_type": "census",
+  "region": "Mexico",
+  "era": "1850-1880",
+  "topic": "orphanages",
+  "description": "Digitized census from Mexico covering 1850-1880, with entries about orphanages."
+ },
+ {
+  "id": "col-0337",
+  "title": "Quebec land deeds, 1910-1940",
+  "record_type": "land deeds",
+  "region": "Quebec",
+  "era": "1910-1940",
+  "topic": "coal mining towns",
+  "description": "Digitized land deeds from Quebec covering 1910-1940, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0338",
+  "title": "Poland church registers, 1800-1850",
+  "record_type": "church registers",
+  "region": "Poland",
+  "era": "1800-1850",
+  "topic": "factory workers",
+  "description": "Digitized church registers from Poland covering 1800-1850, with entries about factory workers."
+ },
+ {
+  "id": "col-0339",
+  "title": "Mexico newspapers, 1940-1970",
+  "record_type": "newspapers",
+  "region": "Mexico",
+  "era": "1940-1970",
+  "topic": "farming families",
+  "description": "Digitized newspapers from Mexico covering 1940-1970, with entries about farming families."
+ },
+ {
+  "id": "col-0340",
+  "title": "Ireland census, 1800-1850",
+  "record_type": "census",
+  "region": "Ireland",
+  "era": "1800-1850",
+  "topic": "railroad workers",
+  "description": "Digitized census from Ireland covering 1800-1850, with entries about railroad workers."
+ },
+ {
+  "id": "col-0341",
+  "title": "Italy immigration manifests, 1940-1970",
+  "record_type": "immigration manifests",
+  "region": "Italy",
+  "era": "1940-1970",
+  "topic": "railroad workers",
+  "description": "Digitized immigration manifests from Italy covering 1940-1970, with entries about railroad workers."
+ },
+ {
+  "id": "col-0342",
+  "title": "Mexico church registers, 1910-1940",
+  "record_type": "church registers",
+  "region": "Mexico",
+  "era": "1910-1940",
+  "topic": "orphanages",
+  "description": "Digitized church registers from Mexico covering 1910-1940, with entries about orphanages."
+ },
+ {
+  "id": "col-0343",
+  "title": "Germany land deeds, 1850-1880",
+  "record_type": "land deeds",
+  "region": "Germany",
+  "era": "1850-1880",
+  "topic": "railroad workers",
+  "description": "Digitized land deeds from Germany covering 1850-1880, with entries about railroad workers."
+ },
+ {
+  "id": "col-0344",
+  "title": "Texas land deeds, 1850-1880",
+  "record_type": "land deeds",
+  "region": "Texas",
+  "era": "1850-1880",
+  "topic": "factory workers",
+  "description": "Digitized land deeds from Texas covering 1850-1880, with entries about factory workers."
+ },
+ {
+  "id": "col-0345",
+  "title": "Mexico census, 1850-1880",
+  "record_type": "census",
+  "region": "Mexico",
+  "era": "1850-1880",
+  "topic": "fishing villages",
+  "description": "Digitized census from Mexico covering 1850-1880, with entries about fishing villages."
+ },
+ {
+  "id": "col-0346",
+  "title": "Italy birth records, 1850-1880",
+  "record_type": "birth records",
+  "region": "Italy",
+  "era": "1850-1880",
+  "topic": "orphanages",
+  "description": "Digitized birth records from Italy covering 1850-1880, with entries about orphanages."
+ },
+ {
+  "id": "col-0347",
+  "title": "Sweden city directories, 1800-1850",
+  "record_type": "city directories",
+  "region": "Sweden",
+  "era": "1800-1850",
+  "topic": "farming families",
+  "description": "Digitized city directories from Sweden covering 1800-1850, with entries about farming families."
+ },
+ {
+  "id": "col-0348",
+  "title": "Poland church registers, 1940-1970",
+  "record_type": "church registers",
+  "region": "Poland",
+  "era": "1940-1970",
+  "topic": "fishing villages",
+  "description": "Digitized church registers from Poland covering 1940-1970, with entries about fishing villages."
+ },
+ {
+  "id": "col-0349",
+  "title": "Ohio land deeds, 1910-1940",
+  "record_type": "land deeds",
+  "region": "Ohio",
+  "era": "1910-1940",
+  "topic": "veterans",
+  "description": "Digitized land deeds from Ohio covering 1910-1940, with entries about veterans."
+ },
+ {
+  "id": "col-0350",
+  "title": "Ireland marriage records, 1800-1850",
+  "record_type": "marriage records",
+  "region": "Ireland",
+  "era": "1800-1850",
+  "topic": "farming families",
+  "description": "Digitized marriage records from Ireland covering 1800-1850, with entries about farming families."
+ },
+ {
+  "id": "col-0351",
+  "title": "Ireland church registers, 1910-1940",
+  "record_type": "church registers",
+  "region": "Ireland",
+  "era": "1910-1940",
+  "topic": "factory workers",
+  "description": "Digitized church registers from Ireland covering 1910-1940, with entries about factory workers."
+ },
+ {
+  "id": "col-0352",
+  "title": "Germany death records, 1800-1850",
+  "record_type": "death records",
+  "region": "Germany",
+  "era": "1800-1850",
+  "topic": "port arrivals",
+  "description": "Digitized death records from Germany covering 1800-1850, with entries about port arrivals."
+ },
+ {
+  "id": "col-0353",
+  "title": "California census, 1940-1970",
+  "record_type": "census",
+  "region": "California",
+  "era": "1940-1970",
+  "topic": "veterans",
+  "description": "Digitized census from California covering 1940-1970, with entries about veterans."
+ },
+ {
+  "id": "col-0354",
+  "title": "New York marriage records, 1850-1880",
+  "record_type": "marriage records",
+  "region": "New York",
+  "era": "1850-1880",
+  "topic": "coal mining towns",
+  "description": "Digitized marriage records from New York covering 1850-1880, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0355",
+  "title": "Germany land deeds, 1940-1970",
+  "record_type": "land deeds",
+  "region": "Germany",
+  "era": "1940-1970",
+  "topic": "orphanages",
+  "description": "Digitized land deeds from Germany covering 1940-1970, with entries about orphanages."
+ },
+ {
+  "id": "col-0356",
+  "title": "Sweden birth records, 1800-1850",
+  "record_type": "birth records",
+  "region": "Sweden",
+  "era": "1800-1850",
+  "topic": "fishing villages",
+  "description": "Digitized birth records from Sweden covering 1800-1850, with entries about fishing villages."
+ },
+ {
+  "id": "col-0357",
+  "title": "Ireland church registers, 1910-1940",
+  "record_type": "church registers",
+  "region": "Ireland",
+  "era": "1910-1940",
+  "topic": "coal mining towns",
+  "description": "Digitized church registers from Ireland covering 1910-1940, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0358",
+  "title": "Italy newspapers, 1910-1940",
+  "record_type": "newspapers",
+  "region": "Italy",
+  "era": "1910-1940",
+  "topic": "factory workers",
+  "description": "Digitized newspapers from Italy covering 1910-1940, with entries about factory workers."
+ },
+ {
+  "id": "col-0359",
+  "title": "Italy death records, 1880-1910",
+  "record_type": "death records",
+  "region": "Italy",
+  "era": "1880-1910",
+  "topic": "veterans",
+  "description": "Digitized death records from Italy covering 1880-1910, with entries about veterans."
+ },
+ {
+  "id": "col-0360",
+  "title": "Italy census, 1880-1910",
+  "record_type": "census",
+  "region": "Italy",
+  "era": "1880-1910",
+  "topic": "orphanages",
+  "description": "Digitized census from Italy covering 1880-1910, with entries about orphanages."
+ },
+ {
+  "id": "col-0361",
+  "title": "Sweden census, 1940-1970",
+  "record_type": "census",
+  "region": "Sweden",
+  "era": "1940-1970",
+  "topic": "coal mining towns",
+  "description": "Digitized census from Sweden covering 1940-1970, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0362",
+  "title": "Sweden church registers, 1880-1910",
+  "record_type": "church registers",
+  "region": "Sweden",
+  "era": "1880-1910",
+  "topic": "veterans",
+  "description": "Digitized church registers from Sweden covering 1880-1910, with entries about veterans."
+ },
+ {
+  "id": "col-0363",
+  "title": "Ohio birth records, 1800-1850",
+  "record_type": "birth records",
+  "region": "Ohio",
+  "era": "1800-1850",
+  "topic": "factory workers",
+  "description": "Digitized birth records from Ohio covering 1800-1850, with entries about factory workers."
+ },
+ {
+  "id": "col-0364",
+  "title": "Mexico immigration manifests, 1850-1880",
+  "record_type": "immigration manifests",
+  "region": "Mexico",
+  "era": "1850-1880",
+  "topic": "factory workers",
+  "description": "Digitized immigration manifests from Mexico covering 1850-1880, with entries about factory workers."
+ },
+ {
+  "id": "col-0365",
+  "title": "Mexico military service files, 1910-1940",
+  "record_type": "military service files",
+  "region": "Mexico",
+  "era": "1910-1940",
+  "topic": "railroad workers",
+  "description": "Digitized military service files from Mexico covering 1910-1940, with entries about railroad workers."
+ },
+ {
+  "id": "col-0366",
+  "title": "Mexico land deeds, 1910-1940",
+  "record_type": "land deeds",
+  "region": "Mexico",
+  "era": "1910-1940",
+  "topic": "fishing villages",
+  "description": "Digitized land deeds from Mexico covering 1910-1940, with entries about fishing villages."
+ },
+ {
+  "id": "col-0367",
+  "title": "Ohio newspapers, 1800-1850",
+  "record_type": "newspapers",
+  "region": "Ohio",
+  "era": "1800-1850",
+  "topic": "farming families",
+  "description": "Digitized newspapers from Ohio covering 1800-1850, with entries about farming families."
+ },
+ {
+  "id": "col-0368",
+  "title": "Scotland city directories, 1850-1880",
+  "record_type": "city directories",
+  "region": "Scotland",
+  "era": "1850-1880",
+  "topic": "orphanages",
+  "description": "Digitized city directories from Scotland covering 1850-1880, with entries about orphanages."
+ },
+ {
+  "id": "col-0369",
+  "title": "New York death records, 1940-1970",
+  "record_type": "death records",
+  "region": "New York",
+  "era": "1940-1970",
+  "topic": "port arrivals",
+  "description": "Digitized death records from New York covering 1940-1970, with entries about port arrivals."
+ },
+ {
+  "id": "col-0370",
+  "title": "Germany land deeds, 1850-1880",
+  "record_type": "land deeds",
+  "region": "Germany",
+  "era": "1850-1880",
+  "topic": "farming families",
+  "description": "Digitized land deeds from Germany covering 1850-1880, with entries about farming families."
+ },
+ {
+  "id": "col-0371",
+  "title": "Italy census, 1800-1850",
+  "record_type": "census",
+  "region": "Italy",
+  "era": "1800-1850",
+  "topic": "factory workers",
+  "description": "Digitized census from Italy covering 1800-1850, with entries about factory workers."
+ },
+ {
+  "id": "col-0372",
+  "title": "Germany military service files, 1800-1850",
+  "record_type": "military service files",
+  "region": "Germany",
+  "era": "1800-1850",
+  "topic": "farming families",
+  "description": "Digitized military service files from Germany covering 1800-1850, with entries about farming families."
+ },
+ {
+  "id": "col-0373",
+  "title": "Germany census, 1800-1850",
+  "record_type": "census",
+  "region": "Germany",
+  "era": "1800-1850",
+  "topic": "port arrivals",
+  "description": "Digitized census from Germany covering 1800-1850, with entries about port arrivals."
+ },
+ {
+  "id": "col-0374",
+  "title": "Italy census, 1940-1970",
+  "record_type": "census",
+  "region": "Italy",
+  "era": "1940-1970",
+  "topic": "railroad workers",
+  "description": "Digitized census from Italy covering 1940-1970, with entries about railroad workers."
+ },
+ {
+  "id": "col-0375",
+  "title": "Ohio death records, 1800-1850",
+  "record_type": "death records",
+  "region": "Ohio",
+  "era": "1800-1850",
+  "topic": "coal mining towns",
+  "description": "Digitized death records from Ohio covering 1800-1850, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0376",
+  "title": "Mexico birth records, 1850-1880",
+  "record_type": "birth records",
+  "region": "Mexico",
+  "era": "1850-1880",
+  "topic": "veterans",
+  "description": "Digitized birth records from Mexico covering 1850-1880, with entries about veterans."
+ },
+ {
+  "id": "col-0377",
+  "title": "Ireland birth records, 1800-1850",
+  "record_type": "birth records",
+  "region": "Ireland",
+  "era": "1800-1850",
+  "topic": "port arrivals",
+  "description": "Digitized birth records from Ireland covering 1800-1850, with entries about port arrivals."
+ },
+ {
+  "id": "col-0378",
+  "title": "Texas immigration manifests, 1800-1850",
+  "record_type": "immigration manifests",
+  "region": "Texas",
+  "era": "1800-1850",
+  "topic": "factory workers",
+  "description": "Digitized immigration manifests from Texas covering 1800-1850, with entries about factory workers."
+ },
+ {
+  "id": "col-0379",
+  "title": "Quebec birth records, 1850-1880",
+  "record_type": "birth records",
+  "region": "Quebec",
+  "era": "1850-1880",
+  "topic": "orphanages",
+  "description": "Digitized birth records from Quebec covering 1850-1880, with entries about orphanages."
+ },
+ {
+  "id": "col-0380",
+  "title": "Poland military service files, 1910-1940",
+  "record_type": "military service files",
+  "region": "Poland",
+  "era": "1910-1940",
+  "topic": "orphanages",
+  "description": "Digitized military service files from Poland covering 1910-1940, with entries about orphanages."
+ },
+ {
+  "id": "col-0381",
+  "title": "Poland census, 1880-1910",
+  "record_type": "census",
+  "region": "Poland",
+  "era": "1880-1910",
+  "topic": "orphanages",
+  "description": "Digitized census from Poland covering 1880-1910, with entries about orphanages."
+ },
+ {
+  "id": "col-0382",
+  "title": "Scotland census, 1880-1910",
+  "record_type": "census",
+  "region": "Scotland",
+  "era": "1880-1910",
+  "topic": "railroad workers",
+  "description": "Digitized census from Scotland covering 1880-1910, with entries about railroad workers."
+ },
+ {
+  "id": "col-0383",
+  "title": "Ohio land deeds, 1910-1940",
+  "record_type": "land deeds",
+  "region": "Ohio",
+  "era": "1910-1940",
+  "topic": "orphanages",
+  "description": "Digitized land deeds from Ohio covering 1910-1940, with entries about orphanages."
+ },
+ {
+  "id": "col-0384",
+  "title": "Scotland land deeds, 1800-1850",
+  "record_type": "land deeds",
+  "region": "Scotland",
+  "era": "1800-1850",
+  "topic": "coal mining towns",
+  "description": "Digitized land deeds from Scotland covering 1800-1850, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0385",
+  "title": "New York census, 1940-1970",
+  "record_type": "census",
+  "region": "New York",
+  "era": "1940-1970",
+  "topic": "port arrivals",
+  "description": "Digitized census from New York covering 1940-1970, with entries about port arrivals."
+ },
+ {
+  "id": "col-0386",
+  "title": "Texas military service files, 1800-1850",
+  "record_type": "military service files",
+  "region": "Texas",
+  "era": "1800-1850",
+  "topic": "veterans",
+  "description": "Digitized military service files from Texas covering 1800-1850, with entries about veterans."
+ },
+ {
+  "id": "col-0387",
+  "title": "California birth records, 1880-1910",
+  "record_type": "birth records",
+  "region": "California",
+  "era": "1880-1910",
+  "topic": "factory workers",
+  "description": "Digitized birth records from California covering 1880-1910, with entries about factory workers."
+ },
+ {
+  "id": "col-0388",
+  "title": "Ireland city directories, 1940-1970",
+  "record_type": "city directories",
+  "region": "Ireland",
+  "era": "1940-1970",
+  "topic": "veterans",
+  "description": "Digitized city directories from Ireland covering 1940-1970, with entries about veterans."
+ },
+ {
+  "id": "col-0389",
+  "title": "Ireland immigration manifests, 1800-1850",
+  "record_type": "immigration manifests",
+  "region": "Ireland",
+  "era": "1800-1850",
+  "topic": "railroad workers",
+  "description": "Digitized immigration manifests from Ireland covering 1800-1850, with entries about railroad workers."
+ },
+ {
+  "id": "col-0390",
+  "title": "Italy newspapers, 1910-1940",
+  "record_type": "newspapers",
+  "region": "Italy",
+  "era": "1910-1940",
+  "topic": "factory workers",
+  "description": "Digitized newspapers from Italy covering 1910-1940, with entries about factory workers."
+ },
+ {
+  "id": "col-0391",
+  "title": "California newspapers, 1880-1910",
+  "record_type": "newspapers",
+  "region": "California",
+  "era": "1880-1910",
+  "topic": "orphanages",
+  "description": "Digitized newspapers from California covering 1880-1910, with entries about orphanages."
+ },
+ {
+  "id": "col-0392",
+  "title": "Germany land deeds, 1880-1910",
+  "record_type": "land deeds",
+  "region": "Germany",
+  "era": "1880-1910",
+  "topic": "veterans",
+  "description": "Digitized land deeds from Germany covering 1880-1910, with entries about veterans."
+ },
+ {
+  "id": "col-0393",
+  "title": "Texas death records, 1850-1880",
+  "record_type": "death records",
+  "region": "Texas",
+  "era": "1850-1880",
+  "topic": "port arrivals",
+  "description": "Digitized death records from Texas covering 1850-1880, with entries about port arrivals."
+ },
+ {
+  "id": "col-0394",
+  "title": "Texas birth records, 1940-1970",
+  "record_type": "birth records",
+  "region": "Texas",
+  "era": "1940-1970",
+  "topic": "port arrivals",
+  "description": "Digitized birth records from Texas covering 1940-1970, with entries about port arrivals."
+ },
+ {
+  "id": "col-0395",
+  "title": "Poland military service files, 1800-1850",
+  "record_type": "military service files",
+  "region": "Poland",
+  "era": "1800-1850",
+  "topic": "coal mining towns",
+  "description": "Digitized military service files from Poland covering 1800-1850, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0396",
+  "title": "Scotland city directories, 1800-1850",
+  "record_type": "city directories",
+  "region": "Scotland",
+  "era": "1800-1850",
+  "topic": "coal mining towns",
+  "description": "Digitized city directories from Scotland covering 1800-1850, with entries about coal mining towns."
+ },
+ {
+  "id": "col-0397",
+  "title": "Poland census, 1850-1880",
+  "record_type": "census",
+  "region": "Poland",
+  "era": "1850-1880",
+  "topic": "orphanages",
+  "description": "Digitized census from Poland covering 1850-1880, with entries about orphanages."
+ },
+ {
+  "id": "col-0398",
+  "title": "New York immigration manifests, 1940-1970",
+  "record_type": "immigration manifests",
+  "region": "New York",
+  "era": "1940-1970",
+  "topic": "factory workers",
+  "description": "Digitized immigration manifests from New York covering 1940-1970, with entries about factory workers."
+ },
+ {
+  "id": "col-0399",
+  "title": "Quebec city directories, 1850-1880",
+  "record_type": "city directories",
+  "region": "Quebec",
+  "era": "1850-1880",
+  "topic": "fishing villages",
+  "description": "Digitized city directories from Quebec covering 1850-1880, with entries about fishing villages."
+ }
+]
